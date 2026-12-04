@@ -69,6 +69,24 @@ async function saveIcon(appId, iconUrl, previous) {
   }
 }
 
+/* Feature graphic (1024x500 banner with the game's logo) and the first
+   screenshots, used as artwork on /mobile/. Same caching rule as icons. */
+async function saveImage(rel, url, size, prevKey) {
+  if (!url) return { path: null, key: null };
+  const file = join(ROOT, rel);
+  const key = url.split('/').pop();
+  if (prevKey === key && (await exists(file))) return { path: rel, key };
+  try {
+    const res = await fetch(`${url}=${size}-rw`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    await writeFile(file, Buffer.from(await res.arrayBuffer()));
+    return { path: rel, key };
+  } catch (err) {
+    console.warn(`${rel} not updated: ${err.message}`);
+    return (await exists(file)) ? { path: rel, key: prevKey || null } : { path: null, key: null };
+  }
+}
+
 const previous = await readPrevious();
 const listed = await retry('Developer page', () => gplay.developer({ devId: DEV_ID, num: 60, ...LOCALE }));
 
@@ -83,12 +101,22 @@ for (const item of listed) {
   const app = await retry(item.appId, () => gplay.app({ appId: item.appId, ...LOCALE }));
   const prev = previous.games.find((g) => g.id === item.appId);
   const icon = await saveIcon(item.appId, app.icon, prev);
+  const feature = await saveImage(`assets/play/${item.appId}-feature.webp`, app.headerImage, 'w1024', prev && prev.featureKey);
+  const shots = [];
+  for (const [i, url] of (app.screenshots || []).slice(0, 3).entries()) {
+    const shot = await saveImage(`assets/play/${item.appId}-shot${i + 1}.webp`, url, 'h720', prev && prev.shotKeys && prev.shotKeys[i]);
+    if (shot.path) shots.push(shot);
+  }
   games.push({
     id: item.appId,
     title: app.title,
     url: `https://play.google.com/store/apps/details?id=${item.appId}`,
     icon: icon.icon,
     iconKey: icon.iconKey,
+    feature: feature.path,
+    featureKey: feature.key,
+    screenshots: shots.map((x) => x.path),
+    shotKeys: shots.map((x) => x.key),
     summary: plainText(app.summary),
     genre: app.genre || null,
     free: Boolean(app.free),

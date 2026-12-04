@@ -7,6 +7,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.borderbattles1444",
       "icon": "assets/play/com.triarchinteractive.borderbattles1444.webp",
       "iconKey": "RQ-NUpUgYKfHlQ6B28b0sdpv2gyfU7tHuYBSNBPChy4FbIgp1aouVsqk51EokJWWxYoFTeSTZQJFCS5lO89Y3g",
+      "feature": "assets/play/com.triarchinteractive.borderbattles1444-feature.webp",
+      "featureKey": "ZUWLEpDKsH7CKfLIsy1yEHR_V1a_eB7nOLyyOGVDdmPZEoH0R5BRf7NlJBdnv6umyCgP5wBwxQiMoRe-Hx0geaA",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.borderbattles1444-shot1.webp",
+        "assets/play/com.triarchinteractive.borderbattles1444-shot2.webp",
+        "assets/play/com.triarchinteractive.borderbattles1444-shot3.webp"
+      ],
+      "shotKeys": [
+        "RKQQ85tQenVt4FIKJIkpT-jLnkqq87o64o1NFvAmJ2qZJPhjK1r-k2GCFlkIfEDcaQ85YODkUB9b-0j14n7-",
+        "4DPq4pXYsLWob--i2fwNvF2PVtwQxFjzApUaccEXCM-7ZQs36QqX6RZdK5Q-jYwldnLSbykeVYpdYukJ4vKZ5A",
+        "MsMSHW2fwjeta5lWSLzkBahrnjC29IwrodTheGrLRmgTrWAqChXajmB8wRx8S_DL_SugRKaUudTylstY49_H"
+      ],
       "summary": "Roll the dice, redraw the map. Conquer the world of 1444.",
       "genre": "Strategy",
       "free": true,
@@ -25,6 +37,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.idlespacecolony",
       "icon": "assets/play/com.triarchinteractive.idlespacecolony.webp",
       "iconKey": "XUNRwUvv-md_CopWaIBikuI3c5Ybbt02J8kggwxaq88SuInqLzQWxs-w6zYWl88XqGTMcJ0TaiWqiNEiRt5iZys",
+      "feature": "assets/play/com.triarchinteractive.idlespacecolony-feature.webp",
+      "featureKey": "0O_LevOG7tQO1eTe4f_CdHcTjOEhe-nM6vf10i0Ozs4StxSFrxQoQrEenOJBmf1vag3sQAWm5ANAKTiwL2zcMA",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.idlespacecolony-shot1.webp",
+        "assets/play/com.triarchinteractive.idlespacecolony-shot2.webp",
+        "assets/play/com.triarchinteractive.idlespacecolony-shot3.webp"
+      ],
+      "shotKeys": [
+        "PD7J4EO5vsYYJZ_1FnHX87FntijWze7StVlxzB86qfDIt3ZpS3Q_fBtkVVsiX-T9G1LD_Z7ajfpamOVE7ccHljg",
+        "EqoWzDqqKOhzbjeO2jTmQlxFDpWieXI8fJl7R4ak5fyadmzQF9QwCUcqMNiP7bKbP-SCIUNpNKqwV-pgYv9yKuk",
+        "nQkuEPyJoQCBhec3RNHB6oVc_ZBELmtX-aIF5bxMH0EC0z7oVg1HQle1euLinSKAcTTKcgt5NU9ZSa_iaeZjz7I"
+      ],
       "summary": "Build a space colony, automate your mines and grow an idle galactic empire!",
       "genre": "Casual",
       "free": true,
@@ -43,6 +67,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.tinytrain",
       "icon": "assets/play/com.triarchinteractive.tinytrain.webp",
       "iconKey": "fUGrg56pJIUpQ4NwkxfFNFwCj8qymDI-0VUD6zeym08jypzWPGm7zd8qOU-LjMIPnOFyhrM04_3c5Z2c7Mo8",
+      "feature": "assets/play/com.triarchinteractive.tinytrain-feature.webp",
+      "featureKey": "b0iu09JMCx9MaCz3ejyBOAZV1Jh_tESDouhmlqyhjasrMqNHzL9r7Vp4f5xsCh7Ey9h6NJcQUeJOC-TM52f-TYU",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.tinytrain-shot1.webp",
+        "assets/play/com.triarchinteractive.tinytrain-shot2.webp",
+        "assets/play/com.triarchinteractive.tinytrain-shot3.webp"
+      ],
+      "shotKeys": [
+        "s5A8baiYfXQ1TUcdOph3kSIEJzbpcwp7CP3BNfo1qf01r3yKGMtmf9Xw1QhBzcts7ZztPBqrBH43pvQ9LKiZ5wg",
+        "_UegXLgqLNEG79q1WK4Ki8DjuRx-XAYhMwUPSMx1HdKhR0IFOBdHHFj5SC4qKQH9WTSGI3Y_vXlpWElfYQdR-Ls",
+        "hWRFGIkOD5KbpCPwkbp8596bprwyxmE4sAWyWLGWH4B_hS2SisqK6mPRB76edMTgoHdCe0_0DWoFiX0NZ5Z8"
+      ],
       "summary": "Lay little tracks, guide cute trains home. A calm railway puzzle for everyone.",
       "genre": "Puzzle",
       "free": true,
@@ -61,6 +97,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.wordbound",
       "icon": "assets/play/com.triarchinteractive.wordbound.webp",
       "iconKey": "kaJHWPgVU7uUcCYe42VNAhbHsDdvgaZqHQ-f7wbtgwKXjGe7AeBonivvHXL937vtH-ih5i9MKrY9vVCJyKpzvw",
+      "feature": "assets/play/com.triarchinteractive.wordbound-feature.webp",
+      "featureKey": "81ef7EpYG_3LQb363eVAJ4yCYrGICZnA9AczwotbrzCk_eVXGs_tL1Vn_-bWOn97k8s0TIHcj1gurj2tNvqb",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.wordbound-shot1.webp",
+        "assets/play/com.triarchinteractive.wordbound-shot2.webp",
+        "assets/play/com.triarchinteractive.wordbound-shot3.webp"
+      ],
+      "shotKeys": [
+        "N91Gv6Mm0qlQrCfmFakM3JGR4c41aDgdXM-MHlcsIkS2Im6G23N55DoX8i5RxURDI3cqIBVhuD9-nMqHk2aPjUo",
+        "a7bDW8oMnrLdf3yX2rNvm4KUs121zWY-ws6Xu88lHhAAGehzOIGJep3BA7iRr-eFqEjVwSmVtbjFrnTjPWleSg",
+        "t1WMdaH8QRo7guiMsRe8_d-iLvSLWzPmwz2_vfh_lgbsq7BnGZ6zGqSL7-TKxmVuj6yHnmZmvj3wl0yPN4fe"
+      ],
       "summary": "Find words, restore islands! A cozy word puzzle with 500 levels and 5 islands.",
       "genre": "Puzzle",
       "free": true,
@@ -79,6 +127,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.digblast",
       "icon": "assets/play/com.triarchinteractive.digblast.webp",
       "iconKey": "bXdVzvRp5yeBFhYwgSO-q51E5abHAijidl9hniTn1mCqXLVJOUy2evTQOyIInNHxF23e2yLkF98cNrR-DByaXQ",
+      "feature": "assets/play/com.triarchinteractive.digblast-feature.webp",
+      "featureKey": "xnDQ-ibh3GgrwtWhbTeJUnWiRT2lynuiRMsmK5m457qszQfIMLr0OMkgfuzFiEADaLMNXi18stQC7b_5yVwEmRY",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.digblast-shot1.webp",
+        "assets/play/com.triarchinteractive.digblast-shot2.webp",
+        "assets/play/com.triarchinteractive.digblast-shot3.webp"
+      ],
+      "shotKeys": [
+        "vR_SPKC1sOteMHKq95MBGBotV9Z1i1Kia439Chnkg86N4QSFYon5QjBDarMAd_79Qhx4wCfgENulJt0DMdiDEg",
+        "9jbR_jEBgcME1Ud30RqKQWh8m1tXFtimiDoLTJoSaP2ssbBHJypQDfPqc5WIDrJ9Z2ox5FKYeLUTGYmfZyT7FA",
+        "RiAI0iyKS0jWdE2sekwtE3VfhucE8kiwtz85CgSxe1jXURd3dzXrCqmcZI7TOiu6hiompDvkMjeVJkWKj0bQ"
+      ],
       "summary": "Blast blocks, light up lost relics and fill your own museum of treasures.",
       "genre": "Arcade",
       "free": true,
@@ -97,6 +157,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.idlekingdomisland",
       "icon": "assets/play/com.triarchinteractive.idlekingdomisland.webp",
       "iconKey": "r3WZXdWGGguyVR9gaGDJqk6PFDWoChaKUQTx3siJxZ1wN0FjW2okcWe68Zr2dJ6rEs7IiBRbNd1UPInCc-_V",
+      "feature": "assets/play/com.triarchinteractive.idlekingdomisland-feature.webp",
+      "featureKey": "hsia27ISe1OtVnp3cwe-GRfAzSlFNmm-SYClodbtslmdfpTf68wt1RCy_ObVgiSUeic8ngjtE52mZbc5Cy3a",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.idlekingdomisland-shot1.webp",
+        "assets/play/com.triarchinteractive.idlekingdomisland-shot2.webp",
+        "assets/play/com.triarchinteractive.idlekingdomisland-shot3.webp"
+      ],
+      "shotKeys": [
+        "McOtSVwQko61UZU9qQtmhBfAyea6eoLsLk4EJBylZvSyRcuEmRGEAIZu2XgGPoOdHbWVo-Jr_408b-ygVW83ePY",
+        "PurrxQdfWJduowvxlAi2KjVpcJZ6ZNnTmbN_3qA8AikIgdrywddLHxtR-CMZZ23C7n_auDieNOcjeWW-bMX3Gw",
+        "htZwlFyDGcSZzo6oER8nSjXhHwZjHoKoQRU7k3aeJN-pBiWxxQeW93sEdk4kTxrrMcHVevNVXDClPNcOujdZUuU"
+      ],
       "summary": "Grow a tiny island village into a mighty medieval kingdom. Idle city builder!",
       "genre": "Simulation",
       "free": true,
@@ -115,6 +187,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.cozyislandfarm",
       "icon": "assets/play/com.triarchinteractive.cozyislandfarm.webp",
       "iconKey": "fvX19qiYROI5X9Yd9iMtPcY3IPYeGOlTytjc-PyYiIpBY5B-qaXkUObD8pjumKaF6zAO33JnS-zBVq3wvJvJ",
+      "feature": "assets/play/com.triarchinteractive.cozyislandfarm-feature.webp",
+      "featureKey": "C0FXgOOlUPt3f4EzKLNAAMEw4mKiGEtNmMqgbb0LcFX89cn5rjYTHI7qp-fO8BICg5fEEkoW2NJqm-4bSDqB_Q",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.cozyislandfarm-shot1.webp",
+        "assets/play/com.triarchinteractive.cozyislandfarm-shot2.webp",
+        "assets/play/com.triarchinteractive.cozyislandfarm-shot3.webp"
+      ],
+      "shotKeys": [
+        "yZqpX1__71mBasWCkbw14BMBrTlb7sa6tEhSLRft5c9PW_66KgZQqMgz49AHBXO__a8cfvnofdmXBgfuj-q9QTo",
+        "agujSuibzVav_QS4GVgnxFIPYcFdYIfsTeeNy84FdtrikasjOJtA653_v3kgp991up6O57ZqibnkIJ73mpS4",
+        "eqFyNV76K-Q23zgbEv3g9mqRBidbIqCq8AP-q9-eQTgtibbrYqGajf-ssXAxb8B6BTQYl3KHvxxvpk3Sn_kf1g"
+      ],
       "summary": "Grow crops, raise cute animals and build a cozy island farm. Play offline!",
       "genre": "Simulation",
       "free": true,
@@ -133,6 +217,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.gameshopkeeper",
       "icon": "assets/play/com.triarchinteractive.gameshopkeeper.webp",
       "iconKey": "U5H_FwaJAixlu5mhNhH926IFYmOgsKSYyiNomh72hA_DcuSDVuH4ELxEgxuj2fUQrCedqmIpIV2xODYVKYah",
+      "feature": "assets/play/com.triarchinteractive.gameshopkeeper-feature.webp",
+      "featureKey": "6TBtbQK7RmyqqFcjpBQeUFVNpq_SguzUeO3zySwM3MHUb0hOfvhz3DA09tUkP_RgBDG3Aj7xAFh6rHWEWKkIYg",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.gameshopkeeper-shot1.webp",
+        "assets/play/com.triarchinteractive.gameshopkeeper-shot2.webp",
+        "assets/play/com.triarchinteractive.gameshopkeeper-shot3.webp"
+      ],
+      "shotKeys": [
+        "vRFweteSEVa4RdYGXUa7uLirra7EWs2nPokdAM4vjPa1WGYsx_dNRNhKWhVCzzQCQfYTM4VU2N_uJlDMfQck",
+        "aqSU0cyBtb5ogBmd_-2X6Gxzdjo5nwZeywVTZb0sKwLz3Co7dN8gQrraMZafeqqc-tfv9zKRwn6wJvreeryyZg",
+        "zvTj0Mxpuw3lPaak2i-X9CldZnxyM-iWv_I-kigkEmThxOHBH1EQ4JYUZZzFHbQ_nK6Gpywx_G1oWKcQkxPSVQ"
+      ],
       "summary": "Run an anime toy & card shop: stock shelves, serve customers, grow your store!",
       "genre": "Simulation",
       "free": true,
@@ -151,6 +247,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.idlepaludarium",
       "icon": "assets/play/com.triarchinteractive.idlepaludarium.webp",
       "iconKey": "6Duq7WdAHaIv3sG6kH0awxievsjWZrs4YHxgos9_xsqjvPJXvvSKGeuyXH9-iWTGm8uZFJETGBXPUwxIHrdQhg",
+      "feature": "assets/play/com.triarchinteractive.idlepaludarium-feature.webp",
+      "featureKey": "EccHKyLN6Lm1Rw4erE8kS0gEFuFdSK5VPa7QW-cfMpE9vzLTUKJl3kAANsNBB0EdbmnVkcMMSi2hVSb0zmpE1A",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.idlepaludarium-shot1.webp",
+        "assets/play/com.triarchinteractive.idlepaludarium-shot2.webp",
+        "assets/play/com.triarchinteractive.idlepaludarium-shot3.webp"
+      ],
+      "shotKeys": [
+        "PuGC6onM0Erv7E2tluNZywszSDynIwJ1vP38qbCnHl9Ldd48EXLSaXdIhMSeCHJoD9FPxcnVvPZqVhadbGka",
+        "UrjK735B-zlwFjc-b4M9QAP3k-xvVuxT1v0WAX6PuI25mVohocOuACl9D6RnvSQz02bkEfWOMrf_MPHN7iw1hqw",
+        "MIPn_B5O_dE7tP5iPPpwdnnbzS_I9P_q9J_HkkplhqjszeECATmTomVz2ACDI0QP6JHIjdQasO-CvfiBur4S1uY"
+      ],
       "summary": "From a tiny jar to a giant tank: collect, feed and grow your own water world.",
       "genre": "Simulation",
       "free": true,
@@ -169,6 +277,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.mergeandrebuild",
       "icon": "assets/play/com.triarchinteractive.mergeandrebuild.webp",
       "iconKey": "vAIFAErxCCOCjo0WUec6bbuDDbdlAW6DbeCOXDOs0YA5h0q6CpQn4r6w_L_I7ar5oBmfO_wwn_ZmFTSC7P7kFw",
+      "feature": "assets/play/com.triarchinteractive.mergeandrebuild-feature.webp",
+      "featureKey": "5NZK1o1rwJwZ4AW03GYGT_UlE3xsYNIoUqov8lJ_eEXQC4XaNAO5Z4HN7loqEiOs6Nw53j2PPGBgFCEQz-1NrA",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.mergeandrebuild-shot1.webp",
+        "assets/play/com.triarchinteractive.mergeandrebuild-shot2.webp",
+        "assets/play/com.triarchinteractive.mergeandrebuild-shot3.webp"
+      ],
+      "shotKeys": [
+        "YmLuLZmoZ5P_dN91FhK_QHspMKMqo-aVdbPHptKE0pc-X8mkx_cpklcZsERyIjo6bufLeaOw2XsjRbe7i8s",
+        "2B5yf9E8KnqlMJ3eQFQ7RhcGF_70HXhcLLSy2PTiV5RcaCs3tr73EmkPeoi7g6cdsnw5UDs1hi-5xOFtd4KQ8g",
+        "A7OmXe_Qg9neCO1gD9SX_F1-x0O7lVW_Gb33J5d1bCpxQyKczXu4Ktyf85srpLKB0jZORqqF92k1-OUqLXdnGfI"
+      ],
       "summary": "Merge items, rebuild villages and win back seven cosy lands.",
       "genre": "Casual",
       "free": true,
@@ -187,6 +307,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.tinyislandrescue",
       "icon": "assets/play/com.triarchinteractive.tinyislandrescue.webp",
       "iconKey": "HzPQ8jthmaGH60if16ihycRzx3IyTjOoca-S3N75K5OHwhrkib2sulO_8dW5ljEeoXSzrHMndpkm9ki11FxLVQ",
+      "feature": "assets/play/com.triarchinteractive.tinyislandrescue-feature.webp",
+      "featureKey": "cb58F1E4ZOnoSXGuKl5JePBb40yIcSVxVxuFwY6anWKPSsDolp_T1ka3CcW-eDLbCLaDxge1DCoQ6nWaEGISpA",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.tinyislandrescue-shot1.webp",
+        "assets/play/com.triarchinteractive.tinyislandrescue-shot2.webp",
+        "assets/play/com.triarchinteractive.tinyislandrescue-shot3.webp"
+      ],
+      "shotKeys": [
+        "ehLyEMM5_e4-FN82qTa-IQvOpI-RsNcLAsQXUt0SWW-FskeJsSGXXvrOp8xE0e5m_h2arEBYXqWmZ_5tCtnt4g",
+        "n9mIVY9jL4QuesIVknsZTQ-eumCjtLyImxfr11SyjgLCMkMHNnYIaKjV0mTjhOBLUUTApvR6DIqHZ5rEr_jt",
+        "Y5i-e4OA0szZrEb5GNuaIOnAS88bvFr-mlLiVhJ26cl58vY1epNweVpqGKgMubbtymMNZloNIsKFCO_la9VofA"
+      ],
       "summary": "Restore tiny islands, repair buildings, play 100 cozy levels. Relax & rebuild!",
       "genre": "Arcade",
       "free": true,
@@ -205,6 +337,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.wildwestrails",
       "icon": "assets/play/com.triarchinteractive.wildwestrails.webp",
       "iconKey": "PoHads6EtVC8p9IPuupQO8oPd48Mq7H0jTnrrigoWN6S2g9Qlsc17TC3mTHploISQ8KnXP-56bI1x_r0YR8fIw",
+      "feature": "assets/play/com.triarchinteractive.wildwestrails-feature.webp",
+      "featureKey": "D-rx-Bjt5ZEgmDCsfqxRT__vgwhhrUfAV7ZfARdIdHDhdVHxzev_eyhILjJa4kETr-c-KM1GHe6fwHLzw0_u",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.wildwestrails-shot1.webp",
+        "assets/play/com.triarchinteractive.wildwestrails-shot2.webp",
+        "assets/play/com.triarchinteractive.wildwestrails-shot3.webp"
+      ],
+      "shotKeys": [
+        "CPYJqwoRMFyAKbcANigWlftcl5bvO5ZERlfDXD6Zv7CwJVaLrGcDqMxNtLRuL3aClx3oOEJWengEMul2ceI9xg",
+        "pe2Trcwuj1WTAy6Fxjy7uBirUF-z2dwSemh04EZbSUBIgqBmFxABSU3P3fqsF3Cl0pSLhQ4b28wIxdgPp1Uw",
+        "F9Dznlou7lQsRXZLdg-ufJi_vU8PRKjTxQvh2M_ny2lJZbQT6txtGEZCxJg9NibCKs-rpFqmuurTXwVPHvwGMQ"
+      ],
       "summary": "Lay rails across the Wild West, link the towns and keep every train running.",
       "genre": "Simulation",
       "free": true,

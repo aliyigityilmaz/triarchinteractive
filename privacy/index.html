@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — Triarch Interactive</title>
-  <meta name="description" content="Privacy policy for Triarch Interactive's games on Steam, Google Play and Roblox, and for our website.">
+  <meta name="description" content="Privacy policy for Triarch Interactive's games on Google Play, Steam, the web and Roblox, and for our website.">
   <link rel="canonical" href="https://triarchinteractive.com/privacy/">
   <link rel="icon" type="image/png" href="../assets/companylogo.png">
   <link rel="stylesheet" href="../style.css">
@@ -12,15 +12,27 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
-    .policy { max-width: 760px; margin: 0 auto; padding: 140px 5% 80px; }
+    .policy { max-width: 820px; margin: 0 auto; padding: 140px 5% 80px; }
     .policy h1 { font-family: var(--font-display); font-size: clamp(2.6rem, 7vw, 4.2rem); letter-spacing: .02em; line-height: 1; margin-bottom: 10px; }
     .policy .updated { color: var(--white-dim); margin-bottom: 40px; }
-    .policy h2 { font-family: var(--font-cond); font-weight: 700; font-size: 1.5rem; letter-spacing: .03em; text-transform: uppercase; margin: 40px 0 12px; color: var(--violet-2); }
+    .policy h2 { font-family: var(--font-cond); font-weight: 700; font-size: 1.5rem; letter-spacing: .03em; text-transform: uppercase; margin: 44px 0 12px; color: var(--violet-2); scroll-margin-top: 90px; }
     .policy h3 { font-family: var(--font-cond); font-weight: 600; font-size: 1.15rem; letter-spacing: .03em; margin: 28px 0 8px; color: var(--white); }
     .policy p, .policy li { color: var(--white-dim); line-height: 1.75; margin-bottom: 12px; }
     .policy ul { padding-left: 1.2em; margin-bottom: 12px; }
     .policy a { color: var(--violet-2); text-decoration: underline; text-underline-offset: 3px; }
     .policy strong { color: var(--white); font-weight: 600; }
+    .policy .toc { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0 0 10px; }
+    .policy .toc li { margin: 0; }
+    .policy .toc a { display: inline-block; padding: 6px 12px; border: 1px solid var(--border); border-radius: 999px; font-family: var(--font-cond); font-weight: 600; font-size: .9rem; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; color: var(--white-dim); }
+    .policy .toc a:hover { color: var(--white); border-color: var(--violet); }
+    .policy .table-wrap { overflow-x: auto; margin: 16px 0 20px; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+    .policy table { width: 100%; border-collapse: collapse; font-size: .95rem; min-width: 620px; }
+    .policy th, .policy td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); color: var(--white-dim); vertical-align: top; }
+    .policy th { font-family: var(--font-cond); font-weight: 700; letter-spacing: .05em; text-transform: uppercase; font-size: .85rem; color: var(--white); background: var(--white-faint); }
+    .policy tr:last-child td { border-bottom: 0; }
+    .policy td:first-child { color: var(--white); font-weight: 500; }
+    .policy .yes { color: var(--violet-2); font-weight: 600; }
+    .policy .note { font-size: .92rem; }
   </style>
   <script>
     (function () {
@@ -39,7 +51,8 @@
       <span class="logo-text">TRIARCH INTERACTIVE</span>
     </a>
     <nav aria-label="Primary">
-      <a href="../#projects">Games</a>
+      <a href="../#projects">PC Games</a>
+      <a href="../mobile/">Mobile &amp; Web</a>
       <a href="../#about">Studio</a>
       <a href="../#contact">Contact</a>
     </nav>
@@ -47,114 +60,174 @@
 
   <main class="policy">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: October 28, 2026</p>
+    <p class="updated">Last updated: December 4, 2026</p>
 
-    <p>This policy applies to the games published by Triarch Interactive ("Triarch", "we", "us") on <strong>Steam</strong>, <strong>Google Play</strong> and <strong>Roblox</strong>, and to <a href="https://triarchinteractive.com/">triarchinteractive.com</a>. Each game's store page links here.</p>
+    <p>This privacy policy explains what information the games published by Triarch Interactive ("Triarch", "we", "us") collect, how it is used, and the choices you have. It applies to our games on <strong>Google Play</strong>, <strong>Steam</strong>, the <strong>web</strong> (games you play in your browser) and <strong>Roblox</strong>, and to <a href="https://triarchinteractive.com/">triarchinteractive.com</a>. Each game's store page links here. If you have any questions, contact us at <a href="mailto:support@triarchinteractive.com">support@triarchinteractive.com</a>.</p>
 
-    <h2>The short version</h2>
-    <ul>
-      <li>We build games, not data products. <strong>We do not sell personal data.</strong></li>
-      <li>We do not ask you to create an account with us to play. We do not ask for your name, email address, phone number, contacts, photos or precise location.</li>
-      <li>Progress and settings are stored on your device (or, on Roblox, in Roblox's own data storage). We do not collect them on servers of our own.</li>
-      <li>Our free Android games show ads from Google AdMob. They have no in-app purchases.</li>
-      <li>Roblox runs its own accounts, chat, payments and safety tools. We only see what Roblox makes available to every experience.</li>
+    <ul class="toc" aria-label="Sections">
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#games">Games covered</a></li>
+      <li><a href="#android">Android games</a></li>
+      <li><a href="#online">Online accounts</a></li>
+      <li><a href="#steam">Steam</a></li>
+      <li><a href="#web">Web games</a></li>
+      <li><a href="#roblox">Roblox</a></li>
+      <li><a href="#website">Website</a></li>
+      <li><a href="#delete">Deleting your data</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
 
-    <h2>Games covered</h2>
+    <h2 id="summary">1. Summary</h2>
     <ul>
+      <li>Our games have no user accounts of ours. We do not ask for your name, e-mail address, phone number or any other contact details. (The one exception is a game still in development, Idle Blade Master, which will have optional online features. See <a href="#online">section 4</a>.)</li>
+      <li>Your progress and settings are saved only on your device (or, on Roblox, in Roblox's own storage). We do not run servers of our own for these games.</li>
+      <li>Our free Android games show ads provided by Google AdMob. Some of them also use Google Firebase for analytics and crash reports. These Google services may collect device information as described below.</li>
+      <li>Optional in-app purchases, where a game offers them, are processed entirely by Google Play. We never see your payment details.</li>
+      <li><strong>We do not sell personal data.</strong></li>
+    </ul>
+
+    <h2 id="games">2. Games covered</h2>
+    <ul>
+      <li><strong>Android (Google Play):</strong> Border Battles: 1444, Idle Space Colony, Tiny Train, Wordbound, Dig Blast, Idle Kingdom Island, Cozy Island Farm, Game Shop Keeper, Idle Paludarium, Merge &amp; Rebuild, Tiny Island Rescue and Wild West Rails.</li>
+      <li><strong>Android, in development:</strong> Tap Business: Idle Tycoon, Idle Blade Master and Ashen Keep: The Orc Tide. This policy will apply to them when they are released, and we will update it before release if anything below changes.</li>
       <li><strong>PC (Steam):</strong> Keep It Contained, Keep It Checked, Tinker's Nook, Take That Shot and Endless Check.</li>
-      <li><strong>Android (Google Play):</strong> Wild West Rails, Tiny Island Rescue, Idle Kingdom Island, Idle Paludarium, Merge &amp; Rebuild, Cozy Island Farm, Dig Blast, Game Shop Keeper, Wordbound and Tiny Train.</li>
+      <li><strong>Web (in your browser):</strong> Border Battles: 1444.</li>
       <li><strong>Roblox:</strong> every experience we publish on Roblox.</li>
     </ul>
-    <p>This policy also covers any future game we release that links to this page. Each platform below has its own section.</p>
+    <p>This policy also covers any future game we release that links to this page.</p>
 
-    <h2>Information in all our games</h2>
-    <p>Our games do not ask for your name, email address, location, contacts, photos, microphone or camera, and we do not knowingly collect personal or sensitive information through them.</p>
+    <h2 id="android">3. Android games (Google Play)</h2>
+    <p>Our Android games are distributed through Google Play and are free to play. Google Play itself (downloads, updates, payments, ratings and reviews) runs under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. Through the Play Console we see aggregated install, country, device and crash statistics, and the public reviews you write.</p>
+
+    <h3>What each game uses</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Game</th><th scope="col">Ads (AdMob)</th><th scope="col">Analytics &amp; crash reports (Firebase)</th><th scope="col">In-app purchases</th><th scope="col">Local notifications</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Idle Kingdom Island</td><td class="yes">Yes</td><td class="yes">Analytics + Crashlytics</td><td class="yes">Yes</td><td class="yes">Yes, if you allow</td></tr>
+          <tr><td>Wild West Rails</td><td class="yes">Yes</td><td class="yes">Analytics + Crashlytics</td><td>No</td><td class="yes">Daily reminder, if you switch it on</td></tr>
+          <tr><td>Tiny Train</td><td class="yes">Yes</td><td class="yes">Analytics + Crashlytics</td><td>No</td><td>No</td></tr>
+          <tr><td>Wordbound</td><td class="yes">Yes</td><td class="yes">Analytics + Crashlytics</td><td>No</td><td>No</td></tr>
+          <tr><td>Border Battles: 1444</td><td class="yes">Yes</td><td class="yes">Analytics</td><td>No</td><td>No</td></tr>
+          <tr><td>Idle Space Colony, Dig Blast, Cozy Island Farm, Game Shop Keeper, Idle Paludarium, Merge &amp; Rebuild, Tiny Island Rescue</td><td class="yes">Yes</td><td>No</td><td>No</td><td>No</td></tr>
+          <tr><td>Tap Business: Idle Tycoon <em>(in development)</em></td><td class="yes">Yes</td><td class="yes">Analytics + Crashlytics</td><td class="yes">Yes</td><td class="yes">Yes, if you allow</td></tr>
+          <tr><td>Ashen Keep: The Orc Tide <em>(in development)</em></td><td class="yes">Optional rewarded ads planned</td><td>No</td><td>No</td><td>No</td></tr>
+          <tr><td>Idle Blade Master <em>(in development)</em></td><td colspan="4">Has online features and accounts. See <a href="#online">section 4</a>.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">All of these games use Google's User Messaging Platform to ask for consent where the law requires it (see <a href="#choices">Your choices</a>).</p>
+
+    <h3>Information stored on your device</h3>
+    <p>Each game stores your progress and settings in its private storage on your device: for example your kingdom, farm or colony, building and upgrade levels, resources, levels completed, best scores, daily rewards, quest and achievement progress, sound and notification settings, and the timestamps used to calculate offline earnings. This information is not sent to us. Uninstalling a game, clearing its storage, or using the reset option in its settings (for example "Reset progress" in Idle Kingdom Island) deletes it.</p>
+
+    <h3>Advertising (Google AdMob)</h3>
+    <p>Our Android games are free and show ads provided by Google AdMob (Google LLC):</p>
     <ul>
-      <li><strong>Gameplay data on your device.</strong> Settings, progress, language and save files are stored locally on your device so the game can work. We do not receive them.</li>
-      <li><strong>Platform services.</strong> Steam, Google Play and Roblox run their own services (accounts, purchases, achievements, cloud saves, crash reporting, chat). They handle that data under their own privacy policies, described in the platform sections below. We only see the aggregated or anonymous reports each platform makes available to developers.</li>
+      <li><strong>Optional rewarded video ads</strong> that you choose to watch in exchange for an in-game bonus (for example a continue, extra resources or doubled offline earnings). Rewarded ads are always optional.</li>
+      <li><strong>Occasional short full-screen (interstitial) ads</strong>, for example between levels or runs, or after a kingdom level-up in Idle Kingdom Island. In Wild West Rails, ads never appear while you are building or driving trains. In Idle Kingdom Island, players who have made any purchase, or bought "Remove Ads", do not see full-screen ads.</li>
+    </ul>
+    <p>To show, limit and measure ads and to prevent fraud, the Google Mobile Ads SDK may collect and process, on your device and on Google's servers: your device's advertising ID and app set ID, your IP address (and the approximate location derived from it), device and operating-system information (such as model, OS version, language, app version and network type), information about your interactions with ads (such as app launches, taps and video views), and crash and diagnostic information. We do not receive this data and we do not combine it with other information about you. Google's use of this data is described in the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>, in <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a> and in the <a href="https://support.google.com/admob/answer/6128543" rel="noopener">AdMob data disclosures</a>.</p>
+
+    <h3>Analytics and crash reports (Google Firebase)</h3>
+    <p>Where permitted, and with your consent where the law requires it, the games marked in the table above use Google Firebase Analytics and, where marked, Firebase Crashlytics (Google LLC) to understand how the game is played and to find and fix crashes. Examples of what we look at: which kingdom level or map players reach, how long a run lasts, whether the tutorial is completed, and which shop items are viewed. This may use an app-instance identifier generated by Firebase, your device model, operating-system version, language, app version, approximate country (derived from your IP address), in-game events and crash logs. This information is not linked to your name, e-mail address or any account, and we do not combine it with other data. If you withdraw consent, collection stops. See <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy information</a>. Games not marked in the table have no analytics or crash-reporting SDK.</p>
+
+    <h3>In-app purchases</h3>
+    <p>Idle Kingdom Island offers optional in-app purchases, for example Remove Ads, 2x Income, resource and Crystal packs, bundles, the Starter Pack and the Royal Pass. Tap Business: Idle Tycoon will also offer optional purchases when it is released. Payments are handled entirely by Google Play under Google's terms and privacy policy. We do not receive your name, payment card or billing details; the game only receives confirmation that a purchase was made so that it can deliver the item. Refunds are handled by Google Play. Our other Android games have no in-app purchases.</p>
+
+    <h3>Notifications</h3>
+    <p>If you allow notifications, Idle Kingdom Island schedules local reminders on your device (for example "storage full", "offline earnings ready" or "daily gift ready"), and Wild West Rails schedules at most one daily reminder if you switch it on in Settings. These notifications are created by the game on your phone; no personal data is sent to us or to any server for them. You can turn them off at any time in the game's settings or in your Android notification settings.</p>
+
+    <h3 id="choices">Your choices</h3>
+    <ul>
+      <li><strong>Consent.</strong> In the European Economic Area, the United Kingdom, Switzerland and US states with privacy laws, our games ask for your consent through Google's User Messaging Platform the first time you start them. You can review or change your choice at any time from the privacy option in the game's settings (in Idle Kingdom Island: Settings &rarr; PRIVACY).</li>
+      <li><strong>Advertising ID.</strong> On Android you can reset or delete your advertising ID, or opt out of ads personalisation, in your device settings (usually Settings &rarr; Privacy &rarr; Ads).</li>
+      <li><strong>Notifications.</strong> In the game's settings or in your Android settings.</li>
     </ul>
 
-    <h2>Steam (PC games)</h2>
+    <h2 id="online">4. Games with online accounts (Idle Blade Master, in development)</h2>
+    <p>Idle Blade Master is not released yet. Unlike our other games it will have optional online features: friends, clans, a clan boss, leaderboards and public player profiles. This section describes how it is being built; we will update it before the game is released.</p>
+    <ul>
+      <li><strong>Account.</strong> You can play as a guest. To use online features the game creates an account through Google Firebase Authentication, either anonymous (guest) or linked to your Google account (and, on iOS, Sign in with Apple). If you link Google or Apple, we receive an account identifier and, depending on your settings, the e-mail address of that account. We never see your password.</li>
+      <li><strong>Profile.</strong> When you sign up the game asks for a player name, your character's gender (the hero has a girl and a boy version) and your date of birth. The date of birth is used to check the minimum age and for a birthday gift, and is stored only in your private record on the server. Your player name, hero appearance, level, clan and leaderboard results are public to other players.</li>
+      <li><strong>Server data.</strong> Friends lists, gifts, clan membership, clan boss damage, leaderboard scores and in-game mail are stored on Google Firebase (Cloud Firestore and Cloud Functions). Mail messages are deleted after 30 days.</li>
+      <li><strong>Analytics.</strong> Firebase Analytics receives an age range (for example 18–24), never your date of birth, and the gender you picked, together with in-game events.</li>
+      <li><strong>Purchases and ads.</strong> Optional in-app purchases are processed by Google Play (or the App Store) and checked on the server; we never see payment details. Rewarded ads are optional and limited to a few a day.</li>
+      <li><strong>Notifications.</strong> Daily reward and offline earnings reminders, only if you allow them.</li>
+      <li><strong>Minimum age.</strong> 15. Players who enter a younger age cannot create an online account.</li>
+      <li><strong>Deleting your account.</strong> You can delete your account and all its server data from the game's settings at any time, or by e-mail (see <a href="#delete">Deleting your data</a>).</li>
+    </ul>
+
+    <h2 id="steam">5. Steam (PC games)</h2>
     <p>Keep It Contained, Keep It Checked, Tinker's Nook, Take That Shot and Endless Check are distributed through Steam. They show no ads and have no account system of ours.</p>
     <ul>
       <li><strong>What Steam handles.</strong> Your Steam account, profile name and avatar, purchases and payment details, achievements, Steam Cloud saves (where a game uses them), the Steam overlay and community features such as reviews and discussions. Valve processes this under the <a href="https://store.steampowered.com/privacy_agreement/" rel="noopener">Steam Privacy Policy</a>. Reviews and posts you publish on Steam are public.</li>
-      <li><strong>What we see.</strong> Through Steamworks we see aggregated sales, wishlist and traffic figures (including country-level breakdowns) and the public reviews and posts you write. We do not receive your email address or payment details.</li>
+      <li><strong>What we see.</strong> Through Steamworks we see aggregated sales, wishlist and traffic figures (including country-level breakdowns) and the public reviews and posts you write. We do not receive your e-mail address or payment details.</li>
       <li><strong>On your device.</strong> Settings and save files are kept in your game's local save folder, or in Steam Cloud if the game uses it. Uninstalling the game or deleting the save folder removes the local copy.</li>
     </ul>
 
-    <h2>Google Play (Android games)</h2>
-    <p>Wild West Rails, Tiny Island Rescue, Idle Kingdom Island, Idle Paludarium, Merge &amp; Rebuild, Cozy Island Farm, Dig Blast, Game Shop Keeper, Wordbound and Tiny Train are distributed through Google Play. They are free to play and supported by ads from <strong>Google AdMob</strong> (Google LLC). Google Play itself (downloads, updates, payments, ratings and reviews) runs under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. Through the Play Console we see aggregated install, country, device and crash statistics, and the public reviews you write.</p>
+    <h2 id="web">6. Web games (in your browser)</h2>
+    <p>Border Battles: 1444 can also be played for free on <a href="https://triarchinteractive.com/borderbattles1444/">our website</a>. The web version has no ads, no account and no purchases. Your progress and settings are saved in your browser's own storage on your device; clearing your browser's site data deletes them. The game pages use Google Analytics like the rest of our website (see <a href="#website">section 8</a>), including events such as pressing "Play" or the Google Play button.</p>
 
-    <h3>Advertising</h3>
-    <p>The games show these kinds of ads:</p>
-    <ul>
-      <li><strong>Wild West Rails:</strong> an optional rewarded video you can choose to watch to continue a run, and an interstitial ad that can appear between runs. Ads never appear while you are building or driving trains.</li>
-      <li><strong>Tiny Island Rescue:</strong> full-screen ads between levels and optional rewarded video ads that you choose to watch.</li>
-      <li><strong>Idle Kingdom Island:</strong> optional rewarded video ads that you watch in exchange for a bonus, and an occasional short full-screen ad after a kingdom level-up.</li>
-      <li><strong>Merge &amp; Rebuild:</strong> optional rewarded video ads that you choose to watch, and full-screen ads between levels.</li>
-      <li><strong>Idle Paludarium, Cozy Island Farm, Dig Blast, Game Shop Keeper, Wordbound and Tiny Train:</strong> optional rewarded video ads that you choose to watch, and occasional full-screen ads.</li>
-    </ul>
-    <p>Rewarded ads are always optional.</p>
-    <p><strong>What the ad SDK collects.</strong> To show and measure ads and to prevent fraud, the Google Mobile Ads SDK in these games may collect and share with Google: your IP address (used to estimate a general location), your Android advertising ID and app set ID, device and operating-system information (such as model, OS version, language, app version and network type), product interactions (such as app launches, taps and video views), and diagnostic information (such as launch time and crash or hang data). This data is encrypted in transit. We do not receive it and we do not build profiles of players. Google acts as an independent provider; see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>, the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" rel="noopener">AdMob data disclosures</a>.</p>
-
-    <h3>Consent and your ad choices</h3>
-    <ul>
-      <li><strong>Consent form.</strong> When you first open one of these games, Google's consent form (Google User Messaging Platform) asks for your choices where the law requires it, including in the EEA, the UK, Switzerland and US states with privacy laws. You can change or withdraw your choice at any time from the privacy option in the game's Settings screen.</li>
-      <li><strong>Advertising ID.</strong> You can reset or delete your advertising ID, or opt out of ad personalization, in your Android device settings (usually Settings &rarr; Privacy &rarr; Ads).</li>
-    </ul>
-
-    <h3>Analytics and crash reports (Wild West Rails only)</h3>
-    <p>Wild West Rails also uses Google Firebase Analytics and Firebase Crashlytics to understand how the game is played and to fix crashes. They collect anonymous usage events (for example which map was played, how long a run lasted, whether a tutorial step was finished), device and app information (device model, Android version, language, app version), crash and error reports, and a random app-instance identifier generated by Firebase. They do not collect your name, email address, contacts or precise location, and we do not combine this data with any other data. Where the law requires a consent choice, collection starts only after you have made it and stops if you withdraw it. Google processes this data under its own terms: <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy information</a>. Our other Android games do not use Firebase and have no analytics or crash-reporting SDK of their own.</p>
-
-    <h3>Notifications (Wild West Rails)</h3>
-    <p>If you switch on the daily reminder in Settings, the game schedules at most one local notification a day on your device. It does not use a server and you can switch it off at any time.</p>
-
-    <h3>What stays on your device</h3>
-    <p>Settings, progress, best scores and timestamps used to calculate offline earnings are stored only in each game's private storage on your device. These games have no account system, no server of ours and no in-app purchases. Uninstalling a game, clearing its storage or using the in-game reset option removes that data.</p>
-
-    <h2>Roblox experiences</h2>
+    <h2 id="roblox">7. Roblox experiences</h2>
     <p>This section applies to every experience we publish on Roblox, now and in the future. Roblox is operated by Roblox Corporation, not by us. You need a Roblox account to play, and Roblox, not Triarch, handles sign-up, age settings, chat, parental controls and payments. Whenever you play on Roblox, the <a href="https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use" rel="noopener">Roblox Terms of Use</a> and the <a href="https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy" rel="noopener">Roblox Privacy and Cookie Policy</a> apply.</p>
     <ul>
       <li><strong>What we receive.</strong> As the creator of an experience, we receive the information Roblox makes available to creators: your username, display name and user ID, game metrics (such as how long and how often an experience is played), details of purchases made in our experience, and your regional location. Roblox bases the location on your IP address but does not give us the IP address itself.</li>
       <li><strong>How we use it.</strong> To run the experience, save your progress, deliver items you have bought or earned, understand how the experience is played so we can improve it, and prevent cheating and abuse.</li>
       <li><strong>Saved progress.</strong> Progress such as currency, items and settings is saved in Roblox's own data storage (DataStores) against your user ID. It is kept on Roblox's infrastructure, and we do not copy it to servers of our own.</li>
-      <li><strong>What we do not collect.</strong> We do not ask for your real name, email address, phone number, address or photos, and we do not record voice, video or chat. Chat in our experiences runs through Roblox's own filtered chat system. Our experiences do not show third-party ads and do not use third-party analytics.</li>
+      <li><strong>What we do not collect.</strong> We do not ask for your real name, e-mail address, phone number, address or photos, and we do not record voice, video or chat. Chat in our experiences runs through Roblox's own filtered chat system. Our experiences do not show third-party ads and do not use third-party analytics.</li>
       <li><strong>Purchases.</strong> If one of our experiences offers items, passes or other extras for Robux, Roblox processes the payment, and we only see that a purchase was made for a user ID so that we can deliver it. We never see payment details. Refunds are handled by Roblox under its own terms.</li>
-      <li><strong>Deleting your data.</strong> Email us at <a href="mailto:support@triarchinteractive.com">support@triarchinteractive.com</a> with your Roblox username and user ID, and we will delete the saved game data we hold for your account and confirm by email. Deleting it resets your progress. To delete your Roblox account or the information Roblox holds, contact Roblox directly.</li>
       <li><strong>Reporting problems.</strong> Use Roblox's in-experience report tools to report abuse or inappropriate behaviour. Roblox moderates its platform.</li>
     </ul>
     <p>Roblox is open to players of all ages, so children may play our experiences. Roblox applies age-based safety settings and offers parental controls that parents manage in their child's Roblox account. We do not knowingly collect personal information from children beyond what Roblox makes available to every experience.</p>
 
-    <h2>Information on our website</h2>
+    <h2 id="website">8. Our website</h2>
     <ul>
-      <li><strong>Analytics.</strong> We use Google Analytics to understand how visitors use the site (pages viewed, approximate region, device and browser type). Google may set cookies or similar identifiers for this. You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out add-on</a> or by blocking cookies in your browser.</li>
+      <li><strong>Analytics.</strong> We use Google Analytics to understand how visitors use the site (pages viewed, buttons clicked, approximate region, device and browser type). Google may set cookies or similar identifiers for this. You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out add-on</a> or by blocking cookies in your browser.</li>
       <li><strong>Theme preference.</strong> If you pick a light or dark theme, the choice is saved in your browser's local storage. It never leaves your device.</li>
       <li><strong>Hosting.</strong> The site is hosted on GitHub Pages, which may process technical data such as your IP address to serve pages, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub's privacy statement</a>.</li>
-      <li><strong>Email.</strong> If you write to us, we use your email address and message only to reply to you.</li>
+      <li><strong>E-mail.</strong> If you write to us, we use your e-mail address and message only to reply to you.</li>
     </ul>
 
-    <h2>Sharing</h2>
-    <p>We share information only with the service providers named above (Google for website analytics, ads and, in Wild West Rails, game analytics and crash reports; GitHub for hosting; and Valve (Steam), Google Play and Roblox, which distribute our games) and when the law requires it. We do not sell your information or share it for third-party marketing.</p>
+    <h2 id="delete">9. Deleting your data</h2>
+    <ul>
+      <li><strong>Game data on your device.</strong> Uninstalling a game, clearing its storage, or using its reset option deletes it.</li>
+      <li><strong>Data held by our service providers.</strong> To request deletion of any data related to you that may be held for our games by our service providers (for example Google Firebase or Google AdMob), send an e-mail to <a href="mailto:support@triarchinteractive.com?subject=Delete%20my%20data">support@triarchinteractive.com</a> with the subject <strong>"Delete my data"</strong>. Please include the name of the game. Where you can find it, include the player ID shown in the game's settings. We will respond within 30 days.</li>
+      <li><strong>Idle Blade Master accounts</strong> (when released): delete your account from the game's settings, or e-mail us as above with your player ID.</li>
+      <li><strong>Roblox.</strong> E-mail us with your Roblox username and user ID, and we will delete the saved game data we hold for your account and confirm by e-mail. Deleting it resets your progress. To delete your Roblox account or the information Roblox holds, contact Roblox directly.</li>
+    </ul>
 
-    <h2>Retention</h2>
-    <p>Data on your device stays until you delete it. Roblox save data stays until you ask us to delete it or the experience is retired. Messages you send us are kept only as long as needed to answer you. Data held by Google, Firebase, Valve, Roblox or GitHub follows their own retention policies, and we cannot look it up or delete it for you.</p>
+    <h2>10. Sharing</h2>
+    <p>We share information only with the service providers named in this policy (Google for ads, game analytics, crash reports, Google Play Billing and website analytics; Google Firebase for Idle Blade Master's online features; GitHub for hosting; and Valve (Steam), Google Play and Roblox, which distribute our games) and when the law requires it. We do not sell your information or share it for third-party marketing.</p>
 
-    <h2>Children</h2>
-    <p>Our Steam games, Android games and website are not directed at children under 13 (or the higher minimum age in your country, for example 16 in parts of the EU), and we do not knowingly collect personal information from children. The ad-supported Android games are not designed for children. If you believe a child has sent us personal information, contact us and we will delete it. Roblox is open to players of all ages; see the Roblox section above.</p>
+    <h2>11. Data retention and security</h2>
+    <p>Except for Idle Blade Master's online features once it is released, we do not operate our own servers for our games and do not store your personal data. Data on your device stays until you delete it. Data processed by Google services is retained according to Google's policies and the settings we use in those services (for example, Firebase Analytics data retention is limited). Data is transmitted to Google services over encrypted connections, and data stored on your device is protected by your operating system's app sandbox. Roblox save data stays until you ask us to delete it or the experience is retired. Messages you send us are kept only as long as needed to answer you. Google, Valve, Roblox and GitHub may process data in other countries under their own safeguards. No method of storage or transmission is completely secure.</p>
 
-    <h2>Your rights</h2>
-    <p>Depending on where you live (for example under the GDPR in the EEA and UK, the KVKK in Türkiye, or the CCPA/CPRA in California), you may have the right to access, correct, delete or restrict the use of personal data we hold about you, to object to its processing and to withdraw consent. Because we hold very little, most requests are simple and many are covered by the controls described above. Email us and we will respond. Requests about advertising data collected by Google, or data held by Valve or Roblox, are best sent to them using the links above. You may also complain to your local data-protection authority.</p>
+    <h2>12. Children</h2>
+    <p>Our Android games, Steam games, web games and website are not directed at children under 13 (or the higher minimum age in your country, for example 16 in parts of the EU), and we do not knowingly collect personal information from children under 13. Idle Blade Master's online features will require a minimum age of 15. If you believe a child has provided us with personal information, contact us at <a href="mailto:support@triarchinteractive.com">support@triarchinteractive.com</a> and we will delete it. Roblox is open to players of all ages; see <a href="#roblox">section 7</a>.</p>
 
-    <h2>Security and international transfers</h2>
-    <p>Data stored on your device is protected by your operating system's app sandbox. Google, Valve, Roblox and GitHub may process data in other countries under their own safeguards. No method of storage or transmission is completely secure.</p>
+    <h2>13. Your rights</h2>
+    <p>Depending on where you live (for example under the GDPR in the EEA and UK, the KVKK in Türkiye, or the CCPA/CPRA in California), you may have the right to access, correct, delete or restrict the use of personal data we hold about you, to object to its processing and to withdraw consent. Because we hold very little, most requests are simple and many are covered by the controls described above. E-mail us and we will respond within 30 days. Requests about data collected by Google, Valve or Roblox can also be sent to them directly using the links in this policy. You may also complain to your local data-protection authority.</p>
 
-    <h2>Changes</h2>
-    <p>If we change this policy, or if a game starts to collect more or different data (for example analytics or cloud save), we will post the new version here and update the date above before the change is released.</p>
+    <h2>14. Third-party services used by our games</h2>
+    <ul>
+      <li>Google AdMob and the User Messaging Platform – <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></li>
+      <li>Google Firebase Analytics, Crashlytics, Authentication, Cloud Firestore and Cloud Functions – <a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a></li>
+      <li>Google Play Billing – <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></li>
+      <li>Google Analytics (website) – <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></li>
+      <li>Steam (Valve) – <a href="https://store.steampowered.com/privacy_agreement/" rel="noopener">store.steampowered.com/privacy_agreement</a></li>
+      <li>Roblox – <a href="https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy" rel="noopener">Roblox Privacy and Cookie Policy</a></li>
+      <li>GitHub Pages (website hosting) – <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a></li>
+    </ul>
 
-    <h2>Contact</h2>
+    <h2>15. Changes to this policy</h2>
+    <p>We may update this policy from time to time, for example when a game starts to collect more or different data or a new game is released. The latest version is always available on this page with its "Last updated" date, and we update it before such a change is released.</p>
+
+    <h2 id="contact">16. Contact</h2>
     <p>Triarch Interactive, Istanbul &amp; Berlin<br>
-    <a href="mailto:contact@triarchinteractive.com">contact@triarchinteractive.com</a></p>
+    E-mail: <a href="mailto:support@triarchinteractive.com">support@triarchinteractive.com</a></p>
   </main>
 
   <footer>
@@ -162,7 +235,8 @@
       <span class="footer-logo">TRIARCH INTERACTIVE</span>
       <nav class="footer-links" aria-label="Footer">
         <a href="../">Home</a>
-        <a href="../#projects">Games</a>
+        <a href="../#projects">PC Games</a>
+        <a href="../mobile/">Mobile &amp; Web</a>
         <a href="../#contact">Contact</a>
       </nav>
       <span class="footer-copy">© 2026 Triarch Interactive. All rights reserved.</span>

@@ -98,6 +98,20 @@ if (window.TriarchData) {
       tile.querySelector('a').href = data.developerUrl;
       TriarchData.newest(data.games).slice(0, 3).forEach((game) => grid.insertBefore(buildPlayCard(game), tile));
     }
+    const icons = document.getElementById('mobileIcons');
+    const withIcons = TriarchData.newest(data.games).filter((g) => g.icon);
+    if (icons && withIcons.length >= 5) {
+      icons.textContent = '';
+      withIcons.slice(0, 5).forEach((game) => {
+        const img = el('img');
+        img.src = game.icon;
+        img.alt = '';
+        img.width = 256;
+        img.height = 256;
+        img.loading = 'lazy';
+        icons.appendChild(img);
+      });
+    }
     if (data.counts) {
       document.querySelectorAll('[data-stat]').forEach((node) => {
         const value = data.counts[node.dataset.stat];
