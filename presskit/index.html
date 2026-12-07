@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark" class="pk">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Press Kit — Triarch Interactive</title>
   <meta name="description" content="Triarch Interactive press kit: studio factsheet, boilerplate, logos, brand colours, typography, backgrounds, social banners and press contacts.">
-  <meta name="theme-color" content="#0E0822">
+  <meta name="theme-color" content="#0a0a0d">
   <link rel="canonical" href="https://triarchinteractive.com/presskit/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Triarch Interactive">
@@ -19,48 +19,64 @@
   <link rel="stylesheet" href="presskit.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="../assets/presskit/brand/previews/hero_background.webp">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('triarch-theme'); } catch (e) {}
+      var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
 </head>
 <body>
 
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="progress-bar" id="progressBar"></div>
 
+  <!-- ── HEADER (same as the main site) ─────────────── -->
   <header id="site-header">
     <a href="../" class="logo-wrap" aria-label="Triarch Interactive — home">
-      <img src="../assets/presskit/logos/previews/header_mark.webp" alt="" class="logo-img" width="34" height="32">
-      <span class="logo-text">TRIARCH <b>INTERACTIVE</b></span>
+      <img src="../assets/companylogo.png" alt="" class="logo-img" width="32" height="32">
+      <span class="logo-text">TRIARCH INTERACTIVE</span>
     </a>
     <nav aria-label="Primary">
-      <a href="../">Home</a>
-      <a href="../#projects">Games</a>
-      <a href="#contact">Press Contact</a>
+      <a href="../#projects">PC Games</a>
+      <a href="../mobile/">Mobile &amp; Web</a>
+      <a href="../#about">Studio</a>
+      <a href="./" aria-current="page">Press Kit</a>
+      <a href="../#contact">Contact</a>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch between light and dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      </button>
     </nav>
   </header>
 
   <main id="main">
 
     <!-- ── HERO ─────────────────────────────────────── -->
-    <section class="pk-hero" aria-labelledby="pk-title">
+    <section class="pk-hero" id="top" aria-labelledby="pk-title">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="pk-hero-inner">
-        <p class="pk-eyebrow">Press Kit · Brand Guidelines 2026</p>
-        <h1 id="pk-title"><img src="../assets/presskit/logos/previews/hero_lockup.webp" alt="Triarch Interactive" width="1200" height="365"></h1>
-        <p class="pk-lede">An independent game studio that develops and self-publishes compact, replayable games for <strong>PC, mobile and web</strong>.</p>
-        <div class="pk-actions">
-          <a href="../assets/presskit/triarch-presskit.zip" download class="pk-btn pk-btn-fill">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
-            Download full kit <small>.zip · 7.5 MB</small>
-          </a>
-          <a href="../assets/presskit/triarch-brand-guidelines.pdf" target="_blank" rel="noopener" class="pk-btn pk-btn-line">Brand guidelines <small>PDF</small></a>
-          <a href="#contact" class="pk-btn pk-btn-ghost">Press contact</a>
+        <div class="pk-hero-text">
+          <p class="hero-eyebrow">Press Kit · Brand Guidelines 2026</p>
+          <h1 id="pk-title" class="pk-title">Press<br><span class="hero-title-outline">Kit</span></h1>
+          <p class="hero-sub">Everything you need to cover Triarch Interactive: studio facts, boilerplate, logos, brand colours, backgrounds and press contacts.</p>
+          <div class="hero-actions">
+            <a href="../assets/presskit/triarch-presskit.zip" download class="btn-fill">Download Full Kit (.zip)</a>
+            <a href="../assets/presskit/triarch-brand-guidelines.pdf" target="_blank" rel="noopener" class="btn-line">Brand Guidelines (PDF)</a>
+          </div>
+          <ul class="pk-stats" aria-label="What's in the kit">
+            <li><b>12</b><span>Logos</span></li>
+            <li><b>11</b><span>Backgrounds &amp; banners</span></li>
+            <li><b>9</b><span>Page brand guide</span></li>
+          </ul>
         </div>
-        <ul class="pk-stats" aria-label="What's in the kit">
-          <li><b>12</b> logos</li>
-          <li><b>11</b> backgrounds &amp; banners</li>
-          <li><b>9</b>-page brand guide</li>
-          <li><b>PNG</b> transparent, high-res</li>
-        </ul>
+        <figure class="pk-hero-art">
+          <img src="../assets/presskit/brand/previews/logo_on_background_large.webp" alt="Triarch Interactive logo on the brand background" width="1400" height="788">
+        </figure>
       </div>
     </section>
 
@@ -72,291 +88,328 @@
       <a href="#type">Type</a>
       <a href="#elements">Elements</a>
       <a href="#downloads">Downloads</a>
-      <a href="#contact">Contact</a>
+      <a href="#press-contact">Contact</a>
     </nav>
 
-    <div class="pk-wrap">
+    <!-- ── 01 STUDIO ──────────────────────────────── -->
+    <section class="section reveal" id="studio" aria-labelledby="studio-h">
+      <div class="section-header">
+        <div>
+          <p class="label">01 — The Studio</p>
+          <h2 id="studio-h">About Triarch<br>Interactive</h2>
+        </div>
+        <p class="section-desc">An independent developer and publisher of compact, replayable games for PC, mobile and web.</p>
+      </div>
 
-      <!-- ── 01 STUDIO ──────────────────────────────── -->
-      <section class="pk-section reveal" id="studio" aria-labelledby="studio-h">
-        <p class="pk-num">01 — The Studio</p>
-        <h2 id="studio-h">About Triarch Interactive</h2>
+      <div class="pk-studio">
+        <div class="pk-about">
+          <p class="pk-lead">An independent game studio that develops and self-publishes compact, replayable games for PC, mobile and web.</p>
+          <p>Triarch Interactive builds games around a single, sharp idea and polishes it until it clicks — from talking your friends through a crisis that only one of you can see, to noticing the one thing that's wrong in a corridor you've walked a dozen times.</p>
+          <p>Alongside its mobile and web games, the studio launched its first PC series, <strong>Keep It</strong>, on Steam in 2026, with more projects already announced.</p>
+          <p>The team of five is split between <strong>Istanbul</strong> and <strong>Berlin</strong> and makes every game in-house, start to finish: design, code, art and release.</p>
 
-        <div class="pk-studio">
-          <div class="pk-about">
-            <p class="pk-lead">An independent game studio that develops and self-publishes compact, replayable games for PC, mobile and web.</p>
-            <p>Triarch Interactive builds games around a single, sharp idea and polishes it until it clicks — from talking your friends through a crisis that only one of you can see, to noticing the one thing that's wrong in a corridor you've walked a dozen times.</p>
-            <p>Alongside its mobile and web games, the studio launched its first PC series, <strong>Keep It</strong>, on Steam in 2026, with more projects already announced.</p>
-            <p>The team of five is split between <strong>Istanbul</strong> and <strong>Berlin</strong> and makes every game in-house, start to finish: design, code, art and release.</p>
-
-            <div class="pk-boiler">
-              <div class="pk-boiler-head">
-                <h3>Boilerplate</h3>
-                <button type="button" class="pk-copy" data-copy-from="boiler-short">Copy</button>
-              </div>
-              <p id="boiler-short">Triarch Interactive is an independent developer and publisher of compact, replayable games for PC, mobile and web.</p>
+          <div class="pk-boiler">
+            <div class="pk-boiler-head">
+              <h3>Boilerplate</h3>
+              <button type="button" class="pk-copy" data-copy-from="boiler-short">Copy</button>
             </div>
-          </div>
-
-          <aside class="pk-facts" aria-labelledby="facts-h">
-            <h3 id="facts-h">Fact sheet</h3>
-            <dl>
-              <div><dt>Studio</dt><dd>Triarch Interactive</dd></div>
-              <div><dt>Type</dt><dd>Independent developer &amp; publisher</dd></div>
-              <div><dt>Based in</dt><dd>Istanbul, Türkiye &amp; Berlin, Germany</dd></div>
-              <div><dt>Team</dt><dd>5 people</dd></div>
-              <div><dt>Platforms</dt><dd>PC (Steam) · Mobile · Web</dd></div>
-              <div><dt>On Steam</dt><dd>Keep It Contained · Keep It Checked</dd></div>
-              <div><dt>Coming soon</dt><dd>Take That Shot · Tinker's Nook</dd></div>
-              <div><dt>Business</dt><dd><a href="mailto:business@triarchinteractive.com">business@triarchinteractive.com</a></dd></div>
-              <div><dt>Contact</dt><dd><a href="mailto:contact@triarchinteractive.com">contact@triarchinteractive.com</a></dd></div>
-              <div><dt>Website</dt><dd><a href="https://triarchinteractive.com/">triarchinteractive.com</a></dd></div>
-              <div><dt>Steam</dt><dd><a href="https://store.steampowered.com/developer/triarchinteractive" target="_blank" rel="noopener">store.steampowered.com/<wbr>developer/<wbr>triarchinteractive</a></dd></div>
-              <div><dt>Community</dt><dd><a href="https://steamcommunity.com/groups/triarchinteractive" target="_blank" rel="noopener">steamcommunity.com/<wbr>groups/<wbr>triarchinteractive</a></dd></div>
-            </dl>
-          </aside>
-        </div>
-      </section>
-
-      <!-- ── 02 LOGO ────────────────────────────────── -->
-      <section class="pk-section reveal" id="logo" aria-labelledby="logo-h">
-        <p class="pk-num">02 — Logo</p>
-        <h2 id="logo-h">The Triarch mark</h2>
-
-        <div class="pk-showcase">
-          <figure class="pk-show pk-show-main">
-            <img src="../assets/presskit/logos/previews/triarch_lockup_horizontal_color_on_dark.webp" alt="Horizontal lockup" width="640" height="195" loading="lazy">
-            <figcaption><b>Horizontal</b> Primary. Headers, banners, video end cards, websites.</figcaption>
-          </figure>
-          <figure class="pk-show">
-            <img src="../assets/presskit/logos/previews/triarch_lockup_stacked_color_on_dark.webp" alt="Stacked lockup" width="640" height="559" loading="lazy">
-            <figcaption><b>Stacked</b> Posters, booth signage, splash screens.</figcaption>
-          </figure>
-          <figure class="pk-show">
-            <img src="../assets/presskit/logos/previews/triarch_mark_color_on_dark.webp" alt="Mark only" width="640" height="599" loading="lazy">
-            <figcaption><b>Mark</b> Avatars, favicons, watermarks.</figcaption>
-          </figure>
-        </div>
-
-        <div class="pk-variants" role="tablist" aria-label="Logo layout">
-          <button type="button" role="tab" aria-selected="true" aria-controls="v-horizontal" id="t-horizontal">Horizontal</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="v-stacked" id="t-stacked" tabindex="-1">Stacked</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="v-mark" id="t-mark" tabindex="-1">Mark</button>
-        </div>
-
-        <div class="pk-tiles wide" id="v-horizontal" role="tabpanel" aria-labelledby="t-horizontal">
-          <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_horizontal_color_on_dark.png" download><span class="pk-tile-art bg-brand"><img src="../assets/presskit/logos/previews/triarch_lockup_horizontal_color_on_dark.webp" alt="Horizontal lockup, colour on dark" width="640" height="195" loading="lazy"></span><span class="pk-tile-meta">Colour <i>on dark</i></span></a>
-          <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_horizontal_color_on_light.png" download><span class="pk-tile-art bg-light"><img src="../assets/presskit/logos/previews/triarch_lockup_horizontal_color_on_light.webp" alt="Horizontal lockup, colour on light" width="640" height="195" loading="lazy"></span><span class="pk-tile-meta">Colour <i>on light</i></span></a>
-          <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_horizontal_mono_white.png" download><span class="pk-tile-art bg-violet"><img src="../assets/presskit/logos/previews/triarch_lockup_horizontal_mono_white.webp" alt="Horizontal lockup, mono white" width="640" height="195" loading="lazy"></span><span class="pk-tile-meta">Mono white <i>photos, busy art</i></span></a>
-          <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_horizontal_mono_black.png" download><span class="pk-tile-art bg-white"><img src="../assets/presskit/logos/previews/triarch_lockup_horizontal_mono_black.webp" alt="Horizontal lockup, mono black" width="640" height="195" loading="lazy"></span><span class="pk-tile-meta">Mono black <i>print, logo walls</i></span></a>
-        </div>
-        <div class="pk-tiles" id="v-stacked" role="tabpanel" aria-labelledby="t-stacked" hidden>
-          <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_stacked_color_on_dark.png" download><span class="pk-tile-art bg-brand"><img src="../assets/presskit/logos/previews/triarch_lockup_stacked_color_on_dark.webp" alt="Stacked lockup, colour on dark" width="640" height="559" loading="lazy"></span><span class="pk-tile-meta">Colour <i>on dark</i></span></a>
-          <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_stacked_color_on_light.png" download><span class="pk-tile-art bg-light"><img src="../assets/presskit/logos/previews/triarch_lockup_stacked_color_on_light.webp" alt="Stacked lockup, colour on light" width="640" height="559" loading="lazy"></span><span class="pk-tile-meta">Colour <i>on light</i></span></a>
-          <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_stacked_mono_white.png" download><span class="pk-tile-art bg-violet"><img src="../assets/presskit/logos/previews/triarch_lockup_stacked_mono_white.webp" alt="Stacked lockup, mono white" width="640" height="559" loading="lazy"></span><span class="pk-tile-meta">Mono white <i>photos, busy art</i></span></a>
-          <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_stacked_mono_black.png" download><span class="pk-tile-art bg-white"><img src="../assets/presskit/logos/previews/triarch_lockup_stacked_mono_black.webp" alt="Stacked lockup, mono black" width="640" height="559" loading="lazy"></span><span class="pk-tile-meta">Mono black <i>print, logo walls</i></span></a>
-        </div>
-        <div class="pk-tiles" id="v-mark" role="tabpanel" aria-labelledby="t-mark" hidden>
-          <a class="pk-tile" href="../assets/presskit/logos/triarch_mark_color_on_dark.png" download><span class="pk-tile-art bg-brand"><img src="../assets/presskit/logos/previews/triarch_mark_color_on_dark.webp" alt="Mark, colour on dark" width="640" height="599" loading="lazy"></span><span class="pk-tile-meta">Colour <i>on dark</i></span></a>
-          <a class="pk-tile" href="../assets/presskit/logos/triarch_mark_color_on_light.png" download><span class="pk-tile-art bg-light"><img src="../assets/presskit/logos/previews/triarch_mark_color_on_light.webp" alt="Mark, colour on light" width="640" height="599" loading="lazy"></span><span class="pk-tile-meta">Colour <i>on light</i></span></a>
-          <a class="pk-tile" href="../assets/presskit/logos/triarch_mark_mono_white.png" download><span class="pk-tile-art bg-violet"><img src="../assets/presskit/logos/previews/triarch_mark_mono_white.webp" alt="Mark, mono white" width="640" height="599" loading="lazy"></span><span class="pk-tile-meta">Mono white <i>photos, busy art</i></span></a>
-          <a class="pk-tile" href="../assets/presskit/logos/triarch_mark_mono_black.png" download><span class="pk-tile-art bg-white"><img src="../assets/presskit/logos/previews/triarch_mark_mono_black.webp" alt="Mark, mono black" width="640" height="599" loading="lazy"></span><span class="pk-tile-meta">Mono black <i>print, logo walls</i></span></a>
-        </div>
-        <p class="pk-hint">Click a logo to download the full-resolution transparent PNG. Use the <strong>colour</strong> versions whenever you can; <strong>mono</strong> versions are for photos, busy art, single-colour print and partner logo walls.</p>
-
-        <div class="pk-rules">
-          <div class="pk-clear">
-            <div class="pk-clear-art" aria-hidden="true">
-              <span class="pk-clear-zone"></span>
-              <img src="../assets/presskit/logos/previews/triarch_lockup_horizontal_color_on_dark.webp" alt="" width="640" height="195" loading="lazy">
-              <i class="x x-top">X</i><i class="x x-left">X</i>
-            </div>
-            <div>
-              <h3>Clear space</h3>
-              <p>Keep empty space around the logo equal to <b>X</b> — the height of the small centre triangle. No text, edges or other logos inside this zone.</p>
-              <h3>Minimum size</h3>
-              <p>Horizontal lockup: <b>140&nbsp;px</b> wide on screen / 35&nbsp;mm in print. Mark only: <b>24&nbsp;px</b> / 8&nbsp;mm. Below that, use the mark alone.</p>
-            </div>
-          </div>
-
-          <div class="pk-dont">
-            <h3>Please don't</h3>
-            <ul>
-              <li>Stretch or squash the logo</li>
-              <li>Change its colours</li>
-              <li>Rotate or tilt it</li>
-              <li>Place it on low-contrast backgrounds</li>
-              <li>Add outlines, hard shadows or effects</li>
-              <li>Retype the name in another font</li>
-            </ul>
+            <p id="boiler-short">Triarch Interactive is an independent developer and publisher of compact, replayable games for PC, mobile and web.</p>
           </div>
         </div>
-      </section>
 
-      <!-- ── 03 COLOUR ──────────────────────────────── -->
-      <section class="pk-section reveal" id="colour" aria-labelledby="colour-h">
-        <p class="pk-num">03 — Colour</p>
-        <h2 id="colour-h">Colour palette</h2>
+        <aside class="pk-facts" aria-labelledby="facts-h">
+          <h3 id="facts-h">Fact Sheet</h3>
+          <dl>
+            <div><dt>Studio</dt><dd>Triarch Interactive</dd></div>
+            <div><dt>Type</dt><dd>Independent developer &amp; publisher</dd></div>
+            <div><dt>Based in</dt><dd>Istanbul, Türkiye &amp; Berlin, Germany</dd></div>
+            <div><dt>Team</dt><dd>5 people</dd></div>
+            <div><dt>Platforms</dt><dd>PC (Steam) · Mobile · Web</dd></div>
+            <div><dt>On Steam</dt><dd>Keep It Contained · Keep It Checked</dd></div>
+            <div><dt>Coming soon</dt><dd>Take That Shot · Tinker's Nook</dd></div>
+            <div><dt>Business</dt><dd><a href="mailto:business@triarchinteractive.com">business@triarchinteractive.com</a></dd></div>
+            <div><dt>Contact</dt><dd><a href="mailto:contact@triarchinteractive.com">contact@triarchinteractive.com</a></dd></div>
+            <div><dt>Website</dt><dd><a href="https://triarchinteractive.com/">triarchinteractive.com</a></dd></div>
+            <div><dt>Steam</dt><dd><a href="https://store.steampowered.com/developer/triarchinteractive" target="_blank" rel="noopener">store.steampowered.com/<wbr>developer/<wbr>triarchinteractive</a></dd></div>
+            <div><dt>Community</dt><dd><a href="https://steamcommunity.com/groups/triarchinteractive" target="_blank" rel="noopener">steamcommunity.com/<wbr>groups/<wbr>triarchinteractive</a></dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
 
-        <div class="pk-swatches">
-          <button type="button" class="pk-swatch big" data-copy="#9669FF" style="--sw:#9669FF; --ink:#fff">
-            <span class="pk-sw-name">Triarch Violet</span>
-            <span class="pk-sw-code">HEX #9669FF<br>RGB 150 105 255</span>
-            <span class="pk-sw-role">Primary accent</span>
-          </button>
-          <button type="button" class="pk-swatch" data-copy="#B096FF" style="--sw:#B096FF; --ink:#1a1033">
-            <span class="pk-sw-name">Soft Violet</span>
-            <span class="pk-sw-code">HEX #B096FF<br>RGB 176 150 255</span>
-            <span class="pk-sw-role">Secondary text</span>
-          </button>
-          <button type="button" class="pk-swatch" data-copy="#F2EDFD" style="--sw:#F2EDFD; --ink:#1a1033">
-            <span class="pk-sw-name">Lavender</span>
-            <span class="pk-sw-code">HEX #F2EDFD<br>RGB 242 237 253</span>
-            <span class="pk-sw-role">Mark &amp; light bg</span>
-          </button>
-          <button type="button" class="pk-swatch" data-copy="#341A78" style="--sw:#341A78; --ink:#F2EDFD">
-            <span class="pk-sw-name">Deep Indigo</span>
-            <span class="pk-sw-code">HEX #341A78<br>RGB 52 26 120</span>
-            <span class="pk-sw-role">Gradient end</span>
-          </button>
-          <button type="button" class="pk-swatch" data-copy="#0E0822" style="--sw:#0E0822; --ink:#F2EDFD">
-            <span class="pk-sw-name">Midnight</span>
-            <span class="pk-sw-code">HEX #0E0822<br>RGB 14 8 34</span>
-            <span class="pk-sw-role">Base background</span>
-          </button>
+    <!-- ── 02 LOGO ────────────────────────────────── -->
+    <section class="section reveal" id="logo" aria-labelledby="logo-h">
+      <div class="section-header">
+        <div>
+          <p class="label">02 — Logo</p>
+          <h2 id="logo-h">The Triarch<br>Mark</h2>
+        </div>
+        <p class="section-desc">Click any logo to download the full-resolution transparent PNG.</p>
+      </div>
+
+      <div class="pk-showcase">
+        <figure class="pk-show pk-show-main">
+          <img src="../assets/presskit/logos/previews/triarch_lockup_horizontal_color_on_dark.webp" alt="Horizontal lockup" width="640" height="195" loading="lazy">
+          <figcaption><b>Horizontal</b> Primary. Headers, banners, video end cards, websites.</figcaption>
+        </figure>
+        <figure class="pk-show">
+          <img src="../assets/presskit/logos/previews/triarch_lockup_stacked_color_on_dark.webp" alt="Stacked lockup" width="640" height="559" loading="lazy">
+          <figcaption><b>Stacked</b> Posters, signage, splash screens.</figcaption>
+        </figure>
+        <figure class="pk-show">
+          <img src="../assets/presskit/logos/previews/triarch_mark_color_on_dark.webp" alt="Mark only" width="640" height="599" loading="lazy">
+          <figcaption><b>Mark</b> Avatars, favicons, watermarks.</figcaption>
+        </figure>
+      </div>
+
+      <h3 class="subhead">Download a version</h3>
+      <div class="pk-variants" role="tablist" aria-label="Logo layout">
+        <button type="button" role="tab" aria-selected="true" aria-controls="v-horizontal" id="t-horizontal">Horizontal</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="v-stacked" id="t-stacked" tabindex="-1">Stacked</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="v-mark" id="t-mark" tabindex="-1">Mark</button>
+      </div>
+
+      <div class="pk-tiles wide" id="v-horizontal" role="tabpanel" aria-labelledby="t-horizontal">
+        <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_horizontal_color_on_dark.png" download><span class="pk-tile-art bg-dark"><img src="../assets/presskit/logos/previews/triarch_lockup_horizontal_color_on_dark.webp" alt="Horizontal lockup, colour on dark" width="640" height="195" loading="lazy"></span><span class="pk-tile-meta">Colour <i>on dark</i></span></a>
+        <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_horizontal_color_on_light.png" download><span class="pk-tile-art bg-light"><img src="../assets/presskit/logos/previews/triarch_lockup_horizontal_color_on_light.webp" alt="Horizontal lockup, colour on light" width="640" height="195" loading="lazy"></span><span class="pk-tile-meta">Colour <i>on light</i></span></a>
+        <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_horizontal_mono_white.png" download><span class="pk-tile-art bg-violet"><img src="../assets/presskit/logos/previews/triarch_lockup_horizontal_mono_white.webp" alt="Horizontal lockup, mono white" width="640" height="195" loading="lazy"></span><span class="pk-tile-meta">Mono white <i>photos, busy art</i></span></a>
+        <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_horizontal_mono_black.png" download><span class="pk-tile-art bg-white"><img src="../assets/presskit/logos/previews/triarch_lockup_horizontal_mono_black.webp" alt="Horizontal lockup, mono black" width="640" height="195" loading="lazy"></span><span class="pk-tile-meta">Mono black <i>print, logo walls</i></span></a>
+      </div>
+      <div class="pk-tiles" id="v-stacked" role="tabpanel" aria-labelledby="t-stacked" hidden>
+        <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_stacked_color_on_dark.png" download><span class="pk-tile-art bg-dark"><img src="../assets/presskit/logos/previews/triarch_lockup_stacked_color_on_dark.webp" alt="Stacked lockup, colour on dark" width="640" height="559" loading="lazy"></span><span class="pk-tile-meta">Colour <i>on dark</i></span></a>
+        <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_stacked_color_on_light.png" download><span class="pk-tile-art bg-light"><img src="../assets/presskit/logos/previews/triarch_lockup_stacked_color_on_light.webp" alt="Stacked lockup, colour on light" width="640" height="559" loading="lazy"></span><span class="pk-tile-meta">Colour <i>on light</i></span></a>
+        <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_stacked_mono_white.png" download><span class="pk-tile-art bg-violet"><img src="../assets/presskit/logos/previews/triarch_lockup_stacked_mono_white.webp" alt="Stacked lockup, mono white" width="640" height="559" loading="lazy"></span><span class="pk-tile-meta">Mono white <i>photos, busy art</i></span></a>
+        <a class="pk-tile" href="../assets/presskit/logos/triarch_lockup_stacked_mono_black.png" download><span class="pk-tile-art bg-white"><img src="../assets/presskit/logos/previews/triarch_lockup_stacked_mono_black.webp" alt="Stacked lockup, mono black" width="640" height="559" loading="lazy"></span><span class="pk-tile-meta">Mono black <i>print, logo walls</i></span></a>
+      </div>
+      <div class="pk-tiles" id="v-mark" role="tabpanel" aria-labelledby="t-mark" hidden>
+        <a class="pk-tile" href="../assets/presskit/logos/triarch_mark_color_on_dark.png" download><span class="pk-tile-art bg-dark"><img src="../assets/presskit/logos/previews/triarch_mark_color_on_dark.webp" alt="Mark, colour on dark" width="640" height="599" loading="lazy"></span><span class="pk-tile-meta">Colour <i>on dark</i></span></a>
+        <a class="pk-tile" href="../assets/presskit/logos/triarch_mark_color_on_light.png" download><span class="pk-tile-art bg-light"><img src="../assets/presskit/logos/previews/triarch_mark_color_on_light.webp" alt="Mark, colour on light" width="640" height="599" loading="lazy"></span><span class="pk-tile-meta">Colour <i>on light</i></span></a>
+        <a class="pk-tile" href="../assets/presskit/logos/triarch_mark_mono_white.png" download><span class="pk-tile-art bg-violet"><img src="../assets/presskit/logos/previews/triarch_mark_mono_white.webp" alt="Mark, mono white" width="640" height="599" loading="lazy"></span><span class="pk-tile-meta">Mono white <i>photos, busy art</i></span></a>
+        <a class="pk-tile" href="../assets/presskit/logos/triarch_mark_mono_black.png" download><span class="pk-tile-art bg-white"><img src="../assets/presskit/logos/previews/triarch_mark_mono_black.webp" alt="Mark, mono black" width="640" height="599" loading="lazy"></span><span class="pk-tile-meta">Mono black <i>print, logo walls</i></span></a>
+      </div>
+      <p class="pk-hint">Use the <strong>colour</strong> versions whenever you can; <strong>mono</strong> versions are for photos, busy art, single-colour print and partner logo walls.</p>
+
+      <div class="pk-rules">
+        <div class="pk-card pk-clear">
+          <div class="pk-clear-art" aria-hidden="true">
+            <span class="pk-clear-zone"></span>
+            <img src="../assets/presskit/logos/previews/triarch_lockup_horizontal_color_on_dark.webp" alt="" width="640" height="195" loading="lazy">
+            <i class="x x-top">X</i><i class="x x-left">X</i>
+          </div>
+          <div>
+            <h3>Clear Space</h3>
+            <p>Keep empty space around the logo equal to <b>X</b> — the height of the small centre triangle. No text, edges or other logos inside this zone.</p>
+            <h3>Minimum Size</h3>
+            <p>Horizontal lockup: <b>140&nbsp;px</b> wide on screen / 35&nbsp;mm in print. Mark only: <b>24&nbsp;px</b> / 8&nbsp;mm. Below that, use the mark alone.</p>
+          </div>
         </div>
 
-        <div class="pk-gradient-row">
-          <div class="pk-gradient"><span>Brand gradient · #0E0822 → #341A78 → glow #6E46E6</span></div>
-          <p>Dark backgrounds are the default. Use violet sparingly as the highlight — the centre of the mark, key words, buttons. <span class="pk-dim">Click a swatch to copy its hex.</span></p>
+        <div class="pk-card pk-dont">
+          <h3>Please Don't</h3>
+          <ul>
+            <li>Stretch or squash the logo</li>
+            <li>Change its colours</li>
+            <li>Rotate or tilt it</li>
+            <li>Place it on low-contrast backgrounds</li>
+            <li>Add outlines, hard shadows or effects</li>
+            <li>Retype the name in another font</li>
+          </ul>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- ── 04 TYPE ────────────────────────────────── -->
-      <section class="pk-section reveal" id="type" aria-labelledby="type-h">
-        <p class="pk-num">04 — Typography</p>
-        <h2 id="type-h">Typefaces</h2>
-
-        <div class="pk-type">
-          <div class="pk-type-row">
-            <div class="pk-type-label"><b>Display</b>Segoe UI Black<br>All caps · tracking +200</div>
-            <div class="pk-type-sample t-display">TRIARCH</div>
-            <p class="pk-type-use">Wordmark, titles, headlines. Always uppercase with wide letter spacing.</p>
-          </div>
-          <div class="pk-type-row">
-            <div class="pk-type-label"><b>Secondary</b>Segoe UI Bold<br>All caps · tracking +300–550</div>
-            <div class="pk-type-sample t-secondary">INTERACTIVE</div>
-            <p class="pk-type-use">"INTERACTIVE" line, labels, section eyebrows. Soft Violet or white.</p>
-          </div>
-          <div class="pk-type-row">
-            <div class="pk-type-label"><b>Body</b>Segoe UI Regular / Semibold<br>Sentence case · tracking 0</div>
-            <div class="pk-type-sample t-body">We make compact, replayable games built around one sharp idea.<span>Aa Bb Cc Çç Ğğ İı Öö Şş Üü 0123456789</span></div>
-            <p class="pk-type-use">Press releases, descriptions, website copy, store text.</p>
-          </div>
+    <!-- ── 03 COLOUR ──────────────────────────────── -->
+    <section class="section reveal" id="colour" aria-labelledby="colour-h">
+      <div class="section-header">
+        <div>
+          <p class="label">03 — Colour</p>
+          <h2 id="colour-h">Colour<br>Palette</h2>
         </div>
-        <p class="pk-hint">Segoe UI ships with Windows. On macOS and the web, use <a href="https://fonts.google.com/specimen/Inter" target="_blank" rel="noopener">Inter</a> (free, Google Fonts): Inter Black for display, Inter Bold for secondary, Inter Regular for body.</p>
-      </section>
+        <p class="section-desc">Dark backgrounds are the default. Violet is the highlight, used sparingly. Click a swatch to copy its hex.</p>
+      </div>
 
-      <!-- ── 05 ELEMENTS ────────────────────────────── -->
-      <section class="pk-section reveal" id="elements" aria-labelledby="elements-h">
-        <p class="pk-num">05 — Graphic language</p>
-        <h2 id="elements-h">Brand elements</h2>
+      <div class="pk-swatches">
+        <button type="button" class="pk-swatch big" data-copy="#9669FF" style="--sw:#9669FF; --ink:#fff">
+          <span class="pk-sw-name">Triarch Violet</span>
+          <span class="pk-sw-code">#9669FF<br>RGB 150 105 255</span>
+          <span class="pk-sw-role">Primary accent</span>
+        </button>
+        <button type="button" class="pk-swatch" data-copy="#B096FF" style="--sw:#B096FF; --ink:#1a1033">
+          <span class="pk-sw-name">Soft Violet</span>
+          <span class="pk-sw-code">#B096FF<br>RGB 176 150 255</span>
+          <span class="pk-sw-role">Secondary text</span>
+        </button>
+        <button type="button" class="pk-swatch" data-copy="#F2EDFD" style="--sw:#F2EDFD; --ink:#1a1033">
+          <span class="pk-sw-name">Lavender</span>
+          <span class="pk-sw-code">#F2EDFD<br>RGB 242 237 253</span>
+          <span class="pk-sw-role">Mark &amp; light bg</span>
+        </button>
+        <button type="button" class="pk-swatch" data-copy="#341A78" style="--sw:#341A78; --ink:#F2EDFD">
+          <span class="pk-sw-name">Deep Indigo</span>
+          <span class="pk-sw-code">#341A78<br>RGB 52 26 120</span>
+          <span class="pk-sw-role">Gradient end</span>
+        </button>
+        <button type="button" class="pk-swatch" data-copy="#0E0822" style="--sw:#0E0822; --ink:#F2EDFD">
+          <span class="pk-sw-name">Midnight</span>
+          <span class="pk-sw-code">#0E0822<br>RGB 14 8 34</span>
+          <span class="pk-sw-role">Base background</span>
+        </button>
+      </div>
 
-        <div class="pk-elements">
-          <img class="pk-elements-art" src="../assets/presskit/brand/previews/logo_on_background_large.webp" alt="Triarch logo on the brand background" width="1400" height="788" loading="lazy">
-          <ul class="pk-elements-list">
-            <li><b>Midnight gradient</b> Diagonal, Midnight to Deep Indigo, with a soft violet glow behind the logo.</li>
-            <li><b>Triangle outlines</b> Large, faint and overlapping; they echo the mark.</li>
-            <li><b>Speed streaks</b> Rounded bars entering from the edges at a −12° angle.</li>
-            <li><b>Sparkles</b> Four-point stars, kept away from the logo.</li>
+      <div class="pk-gradient">
+        <span>Brand gradient</span>
+        <code>#0E0822 → #341A78 → glow #6E46E6</code>
+      </div>
+    </section>
+
+    <!-- ── 04 TYPE ────────────────────────────────── -->
+    <section class="section reveal" id="type" aria-labelledby="type-h">
+      <div class="section-header">
+        <div>
+          <p class="label">04 — Typography</p>
+          <h2 id="type-h">Typefaces</h2>
+        </div>
+        <p class="section-desc">Segoe UI ships with Windows. On macOS and the web, use <a href="https://fonts.google.com/specimen/Inter" target="_blank" rel="noopener">Inter</a> in the same weights.</p>
+      </div>
+
+      <div class="pk-card pk-type">
+        <div class="pk-type-row">
+          <div class="pk-type-label"><b>Display</b>Segoe UI Black<br>All caps · tracking +200</div>
+          <div class="pk-type-sample"><span class="t-display">TRIARCH</span></div>
+          <p class="pk-type-use">Wordmark, titles, headlines. Always uppercase with wide letter spacing.</p>
+        </div>
+        <div class="pk-type-row">
+          <div class="pk-type-label"><b>Secondary</b>Segoe UI Bold<br>All caps · tracking +300–550</div>
+          <div class="pk-type-sample"><span class="t-secondary">INTERACTIVE</span></div>
+          <p class="pk-type-use">"INTERACTIVE" line, labels, section eyebrows. Soft Violet or white.</p>
+        </div>
+        <div class="pk-type-row">
+          <div class="pk-type-label"><b>Body</b>Segoe UI Regular / Semibold<br>Sentence case · tracking 0</div>
+          <div class="pk-type-sample"><span class="t-body">We make compact, replayable games built around one sharp idea.<small>Aa Bb Cc Çç Ğğ İı Öö Şş Üü 0123456789</small></span></div>
+          <p class="pk-type-use">Press releases, descriptions, website copy, store text.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 05 ELEMENTS ────────────────────────────── -->
+    <section class="section reveal" id="elements" aria-labelledby="elements-h">
+      <div class="section-header">
+        <div>
+          <p class="label">05 — Graphic Language</p>
+          <h2 id="elements-h">Brand<br>Elements</h2>
+        </div>
+        <p class="section-desc">Ready-made backgrounds and social images. Click any of them to download the PNG.</p>
+      </div>
+
+      <div class="pk-elements">
+        <img class="pk-elements-art" src="../assets/presskit/brand/previews/triarch_background_1920x1080.webp" alt="Triarch brand background" width="720" height="405" loading="lazy">
+        <ul class="pk-elements-list">
+          <li><b>Midnight gradient</b> Diagonal, Midnight to Deep Indigo, with a soft violet glow behind the logo.</li>
+          <li><b>Triangle outlines</b> Large, faint and overlapping; they echo the mark.</li>
+          <li><b>Speed streaks</b> Rounded bars entering from the edges at a −12° angle.</li>
+          <li><b>Sparkles</b> Four-point stars, kept away from the logo.</li>
+        </ul>
+      </div>
+
+      <h3 class="subhead">Backgrounds &amp; Social</h3>
+      <div class="pk-media">
+        <a class="pk-tile m-wide" href="../assets/presskit/brand/triarch_background_3840x2160.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/triarch_background_3840x2160.webp" alt="Brand background" width="720" height="405" loading="lazy"></span><span class="pk-tile-meta">Background <i>3840×2160 · 4K</i></span></a>
+        <a class="pk-tile m-wide" href="../assets/presskit/brand/triarch_background_1920x1080.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/triarch_background_1920x1080.webp" alt="Brand background" width="720" height="405" loading="lazy"></span><span class="pk-tile-meta">Background <i>1920×1080</i></span></a>
+        <a class="pk-tile m-wide" href="../assets/presskit/brand/triarch_logo_on_background_1920x1080.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/triarch_logo_on_background_1920x1080.webp" alt="Logo on background" width="720" height="405" loading="lazy"></span><span class="pk-tile-meta">Logo on background <i>1920×1080</i></span></a>
+        <a class="pk-tile m-wide" href="../assets/presskit/brand/wallpaper_presskit_1920x1080.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/wallpaper_presskit_1920x1080.webp" alt="Wallpaper" width="720" height="405" loading="lazy"></span><span class="pk-tile-meta">Wallpaper <i>1920×1080</i></span></a>
+        <a class="pk-tile m-wide" href="../assets/presskit/brand/youtube_banner_2560x1440.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/youtube_banner_2560x1440.webp" alt="YouTube banner" width="720" height="405" loading="lazy"></span><span class="pk-tile-meta">YouTube banner <i>2560×1440</i></span></a>
+        <a class="pk-tile m-wide" href="../assets/presskit/brand/discord_banner_960x540.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/discord_banner_960x540.webp" alt="Discord banner" width="720" height="405" loading="lazy"></span><span class="pk-tile-meta">Discord banner <i>960×540</i></span></a>
+        <a class="pk-tile m-wide" href="../assets/presskit/brand/x_twitter_header_1500x500.png" download><span class="pk-tile-art strip"><img src="../assets/presskit/brand/previews/x_twitter_header_1500x500.webp" alt="X header" width="720" height="240" loading="lazy"></span><span class="pk-tile-meta">X header <i>1500×500</i></span></a>
+        <a class="pk-tile m-wide" href="../assets/presskit/brand/linkedin_cover_1584x396.png" download><span class="pk-tile-art strip"><img src="../assets/presskit/brand/previews/linkedin_cover_1584x396.webp" alt="LinkedIn cover" width="720" height="180" loading="lazy"></span><span class="pk-tile-meta">LinkedIn cover <i>1584×396</i></span></a>
+        <a class="pk-tile m-wide" href="../assets/presskit/brand/steam_creator_header_1500x220.png" download><span class="pk-tile-art strip"><img src="../assets/presskit/brand/previews/steam_creator_header_1500x220.webp" alt="Steam creator header" width="720" height="106" loading="lazy"></span><span class="pk-tile-meta">Steam creator header <i>1500×220</i></span></a>
+        <a class="pk-tile m-avatar" href="../assets/presskit/brand/profile_avatar_1024x1024.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/profile_avatar_1024x1024.webp" alt="Profile avatar" width="720" height="720" loading="lazy"></span><span class="pk-tile-meta">Profile avatar <i>1024×1024</i></span></a>
+        <a class="pk-tile m-avatar" href="../assets/presskit/brand/steam_avatar_184x184.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/steam_avatar_184x184.webp" alt="Steam avatar" width="184" height="184" loading="lazy"></span><span class="pk-tile-meta">Steam avatar <i>184×184</i></span></a>
+      </div>
+    </section>
+
+    <!-- ── 06 DOWNLOADS ───────────────────────────── -->
+    <section class="section reveal" id="downloads" aria-labelledby="downloads-h">
+      <div class="section-header">
+        <div>
+          <p class="label">06 — Downloads</p>
+          <h2 id="downloads-h">What's In<br>The Kit</h2>
+        </div>
+        <p class="section-desc">Logos and brand assets may be used by press and creators to cover the studio and its games. Please don't alter the logo or imply endorsement.</p>
+      </div>
+
+      <div class="pk-downloads">
+        <a class="pk-dl pk-dl-main" href="../assets/presskit/triarch-presskit.zip" download>
+          <span class="pk-dl-kind">ZIP · 7.5 MB</span>
+          <b>Full Press Kit</b>
+          <span class="pk-dl-text">Everything on this page: 12 logos, backgrounds, social images and the brand guidelines PDF.</span>
+          <em>Download</em>
+        </a>
+        <a class="pk-dl" href="../assets/presskit/triarch-brand-guidelines.pdf" target="_blank" rel="noopener">
+          <span class="pk-dl-kind">PDF · 3.4 MB</span>
+          <b>Brand Guidelines</b>
+          <span class="pk-dl-text">Studio info, fact sheet, logo rules, colour and typography in 9 pages.</span>
+          <em>Open</em>
+        </a>
+        <a class="pk-dl" href="../assets/presskit/triarch-logos.zip" download>
+          <span class="pk-dl-kind">ZIP · 1.0 MB</span>
+          <b>Logos Only</b>
+          <span class="pk-dl-text">Horizontal, stacked and mark, in colour on dark / light and mono white / black.</span>
+          <em>Download</em>
+        </a>
+        <a class="pk-dl" href="../assets/presskit/triarch-backgrounds-social.zip" download>
+          <span class="pk-dl-kind">ZIP · 3.5 MB</span>
+          <b>Backgrounds &amp; Social</b>
+          <span class="pk-dl-text">1080p and 4K backgrounds, Steam, X, YouTube, LinkedIn and Discord images, avatars.</span>
+          <em>Download</em>
+        </a>
+      </div>
+    </section>
+
+    <!-- ── CONTACT (same layout as the main site) ─── -->
+    <section class="section reveal" id="press-contact" aria-labelledby="contact-h">
+      <div class="section-header">
+        <div>
+          <p class="label">Get In Touch</p>
+          <h2 id="contact-h">Press Contact</h2>
+        </div>
+        <p class="section-desc">Review keys, interviews, preview builds or anything that isn't here — just ask.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-box">
+          <h3>Follow Us</h3>
+          <ul class="social-list">
+            <li><a href="https://www.instagram.com/triarchinteractive/" target="_blank" rel="noopener" class="social-link"><img src="../assets/icons/instagram.png" alt=""> <span>Instagram</span> <em aria-hidden="true">↗</em></a></li>
+            <li><a href="https://www.linkedin.com/company/triarch-interactive/" target="_blank" rel="noopener" class="social-link"><img src="../assets/icons/linkedin.png" alt=""> <span>LinkedIn</span> <em aria-hidden="true">↗</em></a></li>
+            <li><a href="https://tiktok.com/@triarchinteractive" target="_blank" rel="noopener" class="social-link"><img src="../assets/icons/tiktok.png" alt=""> <span>TikTok</span> <em aria-hidden="true">↗</em></a></li>
+            <li><a href="https://store.steampowered.com/developer/triarchinteractive" target="_blank" rel="noopener" class="social-link"><img src="../assets/icons/steam.png" alt=""> <span>Steam</span> <em aria-hidden="true">↗</em></a></li>
+            <li><a href="https://x.com/TriarchInt" target="_blank" rel="noopener" class="social-link"><img src="../assets/icons/x.png" alt=""> <span>X / Twitter</span> <em aria-hidden="true">↗</em></a></li>
+            <li><a href="https://www.reddit.com/r/TriarchInteractive/" target="_blank" rel="noopener" class="social-link"><img src="../assets/icons/reddit.png" alt=""> <span>Reddit</span> <em aria-hidden="true">↗</em></a></li>
+            <li><a href="https://www.youtube.com/@TriarchInteractive" target="_blank" rel="noopener" class="social-link"><img src="../assets/icons/youtube.png" alt=""> <span>YouTube</span> <em aria-hidden="true">↗</em></a></li>
           </ul>
         </div>
 
-        <h3 class="pk-sub">Backgrounds &amp; social <span>Ready-made PNGs, click to download</span></h3>
-        <div class="pk-media">
-          <a class="pk-tile m-wide" href="../assets/presskit/brand/triarch_background_3840x2160.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/triarch_background_3840x2160.webp" alt="Brand background" width="720" height="405" loading="lazy"></span><span class="pk-tile-meta">Background <i>3840×2160 · 4K</i></span></a>
-          <a class="pk-tile m-wide" href="../assets/presskit/brand/triarch_background_1920x1080.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/triarch_background_1920x1080.webp" alt="Brand background" width="720" height="405" loading="lazy"></span><span class="pk-tile-meta">Background <i>1920×1080</i></span></a>
-          <a class="pk-tile m-wide" href="../assets/presskit/brand/triarch_logo_on_background_1920x1080.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/triarch_logo_on_background_1920x1080.webp" alt="Logo on background" width="720" height="405" loading="lazy"></span><span class="pk-tile-meta">Logo on background <i>1920×1080</i></span></a>
-          <a class="pk-tile m-wide" href="../assets/presskit/brand/wallpaper_presskit_1920x1080.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/wallpaper_presskit_1920x1080.webp" alt="Wallpaper" width="720" height="405" loading="lazy"></span><span class="pk-tile-meta">Wallpaper <i>1920×1080</i></span></a>
-          <a class="pk-tile m-wide" href="../assets/presskit/brand/youtube_banner_2560x1440.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/youtube_banner_2560x1440.webp" alt="YouTube banner" width="720" height="405" loading="lazy"></span><span class="pk-tile-meta">YouTube banner <i>2560×1440</i></span></a>
-          <a class="pk-tile m-wide" href="../assets/presskit/brand/discord_banner_960x540.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/discord_banner_960x540.webp" alt="Discord banner" width="720" height="405" loading="lazy"></span><span class="pk-tile-meta">Discord banner <i>960×540</i></span></a>
-          <a class="pk-tile m-strip" href="../assets/presskit/brand/x_twitter_header_1500x500.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/x_twitter_header_1500x500.webp" alt="X header" width="720" height="240" loading="lazy"></span><span class="pk-tile-meta">X header <i>1500×500</i></span></a>
-          <a class="pk-tile m-strip" href="../assets/presskit/brand/linkedin_cover_1584x396.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/linkedin_cover_1584x396.webp" alt="LinkedIn cover" width="720" height="180" loading="lazy"></span><span class="pk-tile-meta">LinkedIn cover <i>1584×396</i></span></a>
-          <a class="pk-tile m-strip" href="../assets/presskit/brand/steam_creator_header_1500x220.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/steam_creator_header_1500x220.webp" alt="Steam creator header" width="720" height="106" loading="lazy"></span><span class="pk-tile-meta">Steam creator header <i>1500×220</i></span></a>
-          <a class="pk-tile m-avatar" href="../assets/presskit/brand/profile_avatar_1024x1024.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/profile_avatar_1024x1024.webp" alt="Profile avatar" width="720" height="720" loading="lazy"></span><span class="pk-tile-meta">Profile avatar <i>1024×1024</i></span></a>
-          <a class="pk-tile m-avatar" href="../assets/presskit/brand/steam_avatar_184x184.png" download><span class="pk-tile-art cover"><img src="../assets/presskit/brand/previews/steam_avatar_184x184.webp" alt="Steam avatar" width="184" height="184" loading="lazy"></span><span class="pk-tile-meta">Steam avatar <i>184×184</i></span></a>
+        <div class="contact-box contact-box-highlight">
+          <h3>Press &amp; General</h3>
+          <p>Coverage, review keys, interviews and general questions.</p>
+          <a href="mailto:contact@triarchinteractive.com" class="email-link">contact@triarchinteractive.com</a>
+          <h3 class="pk-contact-second">Business</h3>
+          <p>Partnerships, publishing and collaborations.</p>
+          <a href="mailto:business@triarchinteractive.com" class="email-link">business@triarchinteractive.com</a>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- ── 06 DOWNLOADS ───────────────────────────── -->
-      <section class="pk-section reveal" id="downloads" aria-labelledby="downloads-h">
-        <p class="pk-num">06 — Downloads</p>
-        <h2 id="downloads-h">What's in the kit</h2>
-
-        <div class="pk-downloads">
-          <a class="pk-dl pk-dl-main" href="../assets/presskit/triarch-presskit.zip" download>
-            <span class="pk-dl-kind">ZIP · 7.5 MB</span>
-            <b>Full press kit</b>
-            <span>Everything on this page: 12 logos, backgrounds, social images and the brand guidelines PDF.</span>
-            <em>Download</em>
-          </a>
-          <a class="pk-dl" href="../assets/presskit/triarch-brand-guidelines.pdf" target="_blank" rel="noopener">
-            <span class="pk-dl-kind">PDF · 3.4 MB</span>
-            <b>Brand guidelines</b>
-            <span>Studio info, fact sheet, logo rules, colour and typography in 9 pages.</span>
-            <em>Open</em>
-          </a>
-          <a class="pk-dl" href="../assets/presskit/triarch-logos.zip" download>
-            <span class="pk-dl-kind">ZIP · 1.0 MB</span>
-            <b>Logos only</b>
-            <span>Horizontal, stacked and mark, each in colour on dark / light and mono white / black.</span>
-            <em>Download</em>
-          </a>
-          <a class="pk-dl" href="../assets/presskit/triarch-backgrounds-social.zip" download>
-            <span class="pk-dl-kind">ZIP · 3.5 MB</span>
-            <b>Backgrounds &amp; social</b>
-            <span>1080p and 4K backgrounds, Steam, X, YouTube, LinkedIn and Discord images, avatars.</span>
-            <em>Download</em>
-          </a>
-        </div>
-        <p class="pk-hint">All Triarch Interactive logos and brand assets may be used by press and content creators for coverage of the studio and its games. Please don't alter the logo or imply endorsement. Need something that isn't here? Just ask.</p>
-      </section>
-
-      <!-- ── CONTACT ────────────────────────────────── -->
-      <section class="pk-contact reveal" id="contact" aria-labelledby="contact-h">
-        <p class="pk-num">Contact</p>
-        <h2 id="contact-h">Get in touch</h2>
-        <div class="pk-mails">
-          <a href="mailto:contact@triarchinteractive.com" class="pk-mail">
-            <span>Press &amp; general</span>
-            <b>contact@triarchinteractive.com</b>
-          </a>
-          <a href="mailto:business@triarchinteractive.com" class="pk-mail">
-            <span>Business &amp; partnerships</span>
-            <b>business@triarchinteractive.com</b>
-          </a>
-        </div>
-        <div class="pk-links">
-          <a href="https://store.steampowered.com/developer/triarchinteractive" target="_blank" rel="noopener">Steam ↗</a>
-          <a href="https://steamcommunity.com/groups/triarchinteractive" target="_blank" rel="noopener">Steam Community ↗</a>
-          <a href="https://x.com/TriarchInt" target="_blank" rel="noopener">X ↗</a>
-          <a href="https://www.youtube.com/@TriarchInteractive" target="_blank" rel="noopener">YouTube ↗</a>
-          <a href="https://www.instagram.com/triarchinteractive/" target="_blank" rel="noopener">Instagram ↗</a>
-          <a href="https://tiktok.com/@triarchinteractive" target="_blank" rel="noopener">TikTok ↗</a>
-          <a href="https://www.linkedin.com/company/triarch-interactive/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="https://www.reddit.com/r/TriarchInteractive/" target="_blank" rel="noopener">Reddit ↗</a>
-        </div>
-      </section>
-
-    </div>
   </main>
 
   <footer>
     <div class="footer-inner">
       <span class="footer-logo">TRIARCH INTERACTIVE</span>
       <nav class="footer-links" aria-label="Footer">
-        <a href="../">Home</a>
-        <a href="../#projects">Games</a>
+        <a href="../#projects">PC Games</a>
+        <a href="../mobile/">Mobile &amp; Web</a>
+        <a href="../#about">Studio</a>
+        <a href="../#contact">Contact</a>
         <a href="./">Press Kit</a>
         <a href="../privacy/">Privacy Policy</a>
       </nav>
