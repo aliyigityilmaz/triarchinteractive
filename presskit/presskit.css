@@ -212,6 +212,23 @@
 .asset-preview.cover { padding: 0; background: #0a0a0d; }
 .asset-preview.cover img { width: 100%; height: 100%; object-fit: contain; }
 .asset-preview img { max-height: 100%; }
+.asset-preview.on-brand { background: linear-gradient(135deg, #0E0822, #341A78); }
+.assets.wide { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.assets.wide .asset-preview { aspect-ratio: 16 / 9; padding: 18px 22px; }
+.assets.wide .asset-preview.cover { padding: 0; }
+.assets.logo-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.assets.logo-row:not(.wide) .asset-preview { padding: 16%; }
+@media (max-width: 900px) { .assets.logo-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.kit-subhead {
+  margin: 28px 0 12px;
+  font-family: var(--font-cond);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.kit-subhead:first-of-type { margin-top: 8px; }
+.kit-subhead span { margin-left: 8px; color: var(--white-dim); font-weight: 500; letter-spacing: 0.3px; text-transform: none; font-size: 0.92rem; }
 .asset-meta {
   display: flex;
   justify-content: space-between;
