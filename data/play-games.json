@@ -2,6 +2,36 @@
   "developerUrl": "https://play.google.com/store/apps/developer?id=Triarch+Interactive",
   "games": [
     {
+      "id": "com.triarchinteractive.tapbusinessidletycoon",
+      "title": "Tap Business: Idle Tycoon",
+      "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.tapbusinessidletycoon",
+      "icon": "assets/play/com.triarchinteractive.tapbusinessidletycoon.webp",
+      "iconKey": "AEecphZHcHHkjJXGZq6acbIXg12DV4QjLPNo4uUkEkQHQXEZailsjKooDsu7oWpgbUv2wVTwzInCjbnJOwZ0dYpA7c7QHuUl5g",
+      "feature": "assets/play/com.triarchinteractive.tapbusinessidletycoon-feature.webp",
+      "featureKey": "AEecphYOuyOMPWENcitFZQc1eY6qT4Yf1naxDBhfiWyB9aLBvV1lUORfZ6OcR0ZPIreQB94g5IoH1PA26pcNfKOGsXbntj3D9CI",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.tapbusinessidletycoon-shot1.webp",
+        "assets/play/com.triarchinteractive.tapbusinessidletycoon-shot2.webp",
+        "assets/play/com.triarchinteractive.tapbusinessidletycoon-shot3.webp"
+      ],
+      "shotKeys": [
+        "AEecphaqDe53W5_ABNupssbStB4Ddi2TJi2gWTWgm_y-XdoJKzLcCfN_sLvcZelN00Q_lPjUKQDkHkax2BOmfEpite_zGUIiNg",
+        "AEecphbNe9ZRGC-MltYNm-bLHlnmY2SVCjWCaF4_JADFpaneUS9cMJGI0n3Olac60IJnKPb_fdfYAo6uR5WUTzVBLu-94azusOeL",
+        "AEecphat9fn0U5-s2lAptoiLdi29gzYVlg2JY0YVwfmiGxzk1vvaDivI55lrMPsC-CH7nb4IRMHuU8a26NO03jkB6a5RBf9wnw"
+      ],
+      "summary": "Tap, invest and grow a city empire - then travel to ancient, future & deep sea!",
+      "genre": "Casual",
+      "free": true,
+      "adSupported": true,
+      "offersIAP": false,
+      "installs": "0+",
+      "minInstalls": 0,
+      "score": null,
+      "ratings": 0,
+      "released": "2026-12-03",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.triarchinteractive.borderbattles1444",
       "title": "Border Battles: 1444",
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.borderbattles1444",
