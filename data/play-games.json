@@ -23,13 +23,13 @@
       "genre": "Casual",
       "free": true,
       "adSupported": true,
-      "offersIAP": false,
-      "installs": "0+",
-      "minInstalls": 0,
+      "offersIAP": true,
+      "installs": "1+",
+      "minInstalls": 1,
       "score": null,
       "ratings": 0,
       "released": "2026-12-03",
-      "updated": "2026-12-16"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.triarchinteractive.borderbattles1444",
