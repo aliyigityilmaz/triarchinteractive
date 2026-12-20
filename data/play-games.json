@@ -3,7 +3,7 @@
   "games": [
     {
       "id": "com.triarchinteractive.tapbusinessidletycoon",
-      "title": "Tap Business: Idle Tycoon",
+      "title": "Tap Business: Idle City Tycoon",
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.tapbusinessidletycoon",
       "icon": "assets/play/com.triarchinteractive.tapbusinessidletycoon.webp",
       "iconKey": "AEecphbTn1zWjsyszIKEb4P5LaUydInrNTaONDQBdZLSrWlyfX4Y730eqZSHppH8Ppnylm3m2SvVH-tqklBFH-wIh_PYcfx4NcAy",
@@ -17,9 +17,9 @@
       "shotKeys": [
         "AEecphbBYbBlXcYItlxAQZKPpAdBjVX-64rWpV1rsEO8tYFT7rkhHWptfYN6NdatDWFCOrOlAZgA0QBCqpC-9TDI5ebxRBRV43Q",
         "AEecphbaQc6XKQlCsnUlvmf8_ZJ2dkdVyDlDTGxRLUlyVe_DWLiB3OZBiobr8GbxyL0MiZo3WIQrUIGuESX_XY8geZoY7ZyP6mY",
-        "AEecphYkLPrGq3UiQd5_teH4jVheXgvjS_WXkmf6AL3R-Tit22mAWvL-sdl8k6vygrZe-8rYnEOFacC5lm05CEuPnFoL8w9u4kc"
+        "AEecphbWw1Jogb05HCdaWn1IN_dHTlhJrglp4kJ9Dyw5xcUOLhoYtOCz1Ikpa5HyG3t5pvOCTVJQR1ICnW9nHVQU3iIeY8qXultL"
       ],
-      "summary": "Tap, invest and grow a city empire - then travel to ancient, future & deep sea!",
+      "summary": "Build your dream city! Idle tycoon money game that keeps earning offline.",
       "genre": "Casual",
       "free": true,
       "adSupported": true,
@@ -29,7 +29,7 @@
       "score": null,
       "ratings": 0,
       "released": "2026-12-03",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "com.triarchinteractive.borderbattles1444",
