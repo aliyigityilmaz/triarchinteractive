@@ -36,7 +36,7 @@
       "title": "Border Battles: 1444",
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.borderbattles1444",
       "icon": "assets/play/com.triarchinteractive.borderbattles1444.webp",
-      "iconKey": "RQ-NUpUgYKfHlQ6B28b0sdpv2gyfU7tHuYBSNBPChy4FbIgp1aouVsqk51EokJWWxYoFTeSTZQJFCS5lO89Y3g",
+      "iconKey": "AEecphbibDtoFOFTNxSVbME-ZS3VP4M3FNAscrPboSE2HyZM61M5b46agTUA9UqlPhyzxBfVyhhNeh9WRRU2H3qiZmvKE9G3VqAo",
       "feature": "assets/play/com.triarchinteractive.borderbattles1444-feature.webp",
       "featureKey": "ZUWLEpDKsH7CKfLIsy1yEHR_V1a_eB7nOLyyOGVDdmPZEoH0R5BRf7NlJBdnv6umyCgP5wBwxQiMoRe-Hx0geaA",
       "screenshots": [
@@ -45,21 +45,21 @@
         "assets/play/com.triarchinteractive.borderbattles1444-shot3.webp"
       ],
       "shotKeys": [
-        "RKQQ85tQenVt4FIKJIkpT-jLnkqq87o64o1NFvAmJ2qZJPhjK1r-k2GCFlkIfEDcaQ85YODkUB9b-0j14n7-",
-        "4DPq4pXYsLWob--i2fwNvF2PVtwQxFjzApUaccEXCM-7ZQs36QqX6RZdK5Q-jYwldnLSbykeVYpdYukJ4vKZ5A",
-        "MsMSHW2fwjeta5lWSLzkBahrnjC29IwrodTheGrLRmgTrWAqChXajmB8wRx8S_DL_SugRKaUudTylstY49_H"
+        "AEecphbth7aGz3N64_Q1_KROnsk_NqOkFcwtqMDLZvl6MNOw7VQIfh_YxImAdp4CiYHhM-X9U8BxMBgfR1O0Tu2JoS9sxIYbsA",
+        "AEecphZAwfcxPH1MnQo6KVdJFJaeTdgErSgeJSetJz1lfuCi91IstGkgZiPRplKnAIWh1aCZiBhXiN0SZFZXjn1o4Ylh1_KyFdQ",
+        "AEecphZbJVpmUKNRpQE07VefEfedD7sPnNLLoL5XzZnQxb9yNwJz4drodcnVvp4yK5H2jRBXtcZWMn-g-dXe6_ZEt7bO5CroNDs"
       ],
       "summary": "Roll the dice, redraw the map. Conquer the world of 1444.",
       "genre": "Strategy",
       "free": true,
       "adSupported": true,
-      "offersIAP": false,
+      "offersIAP": true,
       "installs": "50+",
       "minInstalls": 50,
       "score": null,
       "ratings": 0,
       "released": "2026-11-11",
-      "updated": "2026-11-14"
+      "updated": "2026-12-23"
     },
     {
       "id": "com.triarchinteractive.idlespacecolony",
