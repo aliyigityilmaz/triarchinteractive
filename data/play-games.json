@@ -186,20 +186,20 @@
       "title": "Idle Kingdom Island",
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.idlekingdomisland",
       "icon": "assets/play/com.triarchinteractive.idlekingdomisland.webp",
-      "iconKey": "AEecphakBD3AD0bCq1dEQM7Ha5-Ghwq2cAQsj8GuvYk6-TqLIac9W7EqztUaESLfw_N4DjB29_4hYAod5Z6ETk7D62bgA1t6GKA",
+      "iconKey": "AEecphbMOV9E9Y19SnbXJX4_0dIujCZwqbbuCnJZcDBtne1K8vmaIlLRmSGGGmsXLaP3GTlDse9QbHHReJJz_Q8ZiH_BH-w9XKM",
       "feature": "assets/play/com.triarchinteractive.idlekingdomisland-feature.webp",
-      "featureKey": "AEecphYnf0syCZuxSjgAeu3Tg7ggJNakB_ArYx500jhdUal5fZTAFn39Xv6E-ih94YZoa-lNS2SH4DkhT28QNmjmDMiSFwx-8ZFi",
+      "featureKey": "AEecphbTeY6GpGGIZQEVEbNwtxUgPeSIzlYKxuJjTtFPK8C7Hlqy1WYgdakulwGKUsVtk3DxYZMUewfX5oYIDxnjwyMpcoyfCeo",
       "screenshots": [
         "assets/play/com.triarchinteractive.idlekingdomisland-shot1.webp",
         "assets/play/com.triarchinteractive.idlekingdomisland-shot2.webp",
         "assets/play/com.triarchinteractive.idlekingdomisland-shot3.webp"
       ],
       "shotKeys": [
-        "AEecphYPr2OZ0tbWK5zFns4brWKSDgr0tgvi8T63-D2oDDGOebp7eW5jr1Hz2pKt-ZexIE9bGJsJwue3HMy3nik6KzSmFRYNgA",
-        "AEecphamSCKhf_kq-P8Ktay-4dvB9ix_2MrNAwzBU-b1HYI9T36EeJLX2-_gScUupclugJsvnJMl369_lg0F_SwdfFfEVa9vKB9-",
-        "AEecphYzGWHsH5tftWnxUAzkBKkotAQZYpqRw8SjvEhN7JFlSVdNGojbMhuQ73V5aOMgDvP96U12UNB7J-4lOFzG85cySG3nIOo"
+        "AEecphZUBUvHsOaHvW7gn_MSXbBq0ZgMx3a2t3Z-MmR7tQHXdPw-EHqlq92JuDiUODgbtm5eRtsaT9gFHJDoqqVJ005liVRxRFs",
+        "AEecphaD0ZcvSxXPDD3smkEolU3f6hJAqeZwMV_Rld89pJBOfV42B04UrZxsHTNpSujTD37ymyXXv9sExcKSy792B-AfnV4cBa8",
+        "AEecphbOM0tuoIjpIx8XF4uAiGGFrqUcdTDoXJxBCQrJEkbgRokPHj6EjBkkNBxQudZo68YkO0XXuumDmYg2qgWXQ5E8wVpA0wc"
       ],
-      "summary": "Grow a tiny island village into a mighty medieval kingdom. Cozy idle builder!",
+      "summary": "Build a cozy cat kingdom! Grow a tiny island village in this relaxing idle game.",
       "genre": "Simulation",
       "free": true,
       "adSupported": true,
@@ -209,7 +209,7 @@
       "score": null,
       "ratings": 0,
       "released": "2026-10-22",
-      "updated": "2026-12-08"
+      "updated": "2026-12-24"
     },
     {
       "id": "com.triarchinteractive.cozyislandfarm",
