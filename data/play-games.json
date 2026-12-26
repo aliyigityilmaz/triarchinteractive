@@ -23,7 +23,7 @@
       "genre": "Simulation",
       "free": true,
       "adSupported": true,
-      "offersIAP": false,
+      "offersIAP": true,
       "installs": "0+",
       "minInstalls": 0,
       "score": null,
