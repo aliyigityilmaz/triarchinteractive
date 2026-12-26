@@ -100,7 +100,7 @@ if (window.TriarchData) {
     }
     const icons = document.getElementById('mobileIcons');
     const withIcons = TriarchData.newest(data.games).filter((g) => g.icon);
-    if (icons && withIcons.length >= 5) {
+    if (icons && withIcons.length) {
       icons.textContent = '';
       withIcons.slice(0, 5).forEach((game) => {
         const img = el('img');

@@ -252,7 +252,7 @@ function applyStudioCounts(counts) {
   const note = document.getElementById('mobileNote');
   if (counts.androidInDevelopment > 0) {
     note.textContent = counts.androidInDevelopment + ' more mobile ' + (counts.androidInDevelopment === 1 ? 'title is' : 'titles are') +
-      ' in testing or development. Our mobile games are free to play, supported by optional rewarded ads.';
+      ' in testing or development. Our mobile games are free to play, supported by ads and optional in-app purchases.';
   }
   document.querySelectorAll('[data-bind]').forEach((node) => {
     const value = counts[node.dataset.bind];

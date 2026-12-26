@@ -2,6 +2,36 @@
   "developerUrl": "https://play.google.com/store/apps/developer?id=Triarch+Interactive",
   "games": [
     {
+      "id": "com.triarchinteractive.railoom",
+      "title": "Railoom: Idle Train Map",
+      "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.railoom",
+      "icon": "assets/play/com.triarchinteractive.railoom.webp",
+      "iconKey": "AEecphbK5IKQSth0_Be8PaOjYD9J8kYi7Ow_5LHmHebNrfhaMHAe7E0scTEh66Ojpkd43QrbxY-iTKzsEJTeIhINAEkbWoamA6C2",
+      "feature": "assets/play/com.triarchinteractive.railoom-feature.webp",
+      "featureKey": "AEecphbdrgiTyF_uwQPB9GCEHP76hfQ4-M6ofc9waitY1bM5SLAazKzvFd5QwgMXAkK7FBzNaD_u-qG6XQIhC-1vKR-bu-Tq2Yk",
+      "screenshots": [
+        "assets/play/com.triarchinteractive.railoom-shot1.webp",
+        "assets/play/com.triarchinteractive.railoom-shot2.webp",
+        "assets/play/com.triarchinteractive.railoom-shot3.webp"
+      ],
+      "shotKeys": [
+        "AEecphbtawZgNbCWvwtUSbbo2RtqaDokBHnMiO7_6ZMiHi9gswyWToqUDRv4sf2tAa0NC58M4qmu5L2sYOOZGA9d4QNWajslgj8",
+        "AEecphaw0CX4oS9Kn1FmNSlS9xvskGfluT0ROSyuTlVUr0NRx7_rCnlbv2dpWVSYhhQMOonF_s9Z_-QSw7ADj9X-GS5h1PrTWv8",
+        "AEecphb-OGyXNLBjM_wu1m_ZWOq0ImZ0UC4ncss8Vxh5tebmpbu6TTG8jcKO28MRk-WrSw9J08s01M_3IbMGWUkuB1hSVEmjM6w"
+      ],
+      "summary": "Build real train lines stop by stop and watch your map earn around the clock",
+      "genre": "Simulation",
+      "free": true,
+      "adSupported": true,
+      "offersIAP": false,
+      "installs": "0+",
+      "minInstalls": 0,
+      "score": null,
+      "ratings": 0,
+      "released": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
       "id": "com.triarchinteractive.tapbusinessidletycoon",
       "title": "Tap Business: Idle City Tycoon",
       "url": "https://play.google.com/store/apps/details?id=com.triarchinteractive.tapbusinessidletycoon",
