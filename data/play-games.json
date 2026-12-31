@@ -24,8 +24,8 @@
       "free": true,
       "adSupported": true,
       "offersIAP": true,
-      "installs": "1+",
-      "minInstalls": 1,
+      "installs": "5+",
+      "minInstalls": 5,
       "score": null,
       "ratings": 0,
       "released": "2026-12-26",
@@ -54,12 +54,12 @@
       "free": true,
       "adSupported": true,
       "offersIAP": true,
-      "installs": "100+",
-      "minInstalls": 100,
+      "installs": "500+",
+      "minInstalls": 500,
       "score": null,
       "ratings": 0,
       "released": "2026-12-03",
-      "updated": "2026-12-27"
+      "updated": "2026-12-31"
     },
     {
       "id": "com.triarchinteractive.borderbattles1444",
